@@ -2,8 +2,8 @@
   "formatVersion": 1,
   "subjectType": 6,
   "typeLabel": "real",
-  "updatedAt": "2026-11-24",
-  "recordCount": 27083,
+  "updatedAt": "2026-12-01",
+  "recordCount": 13003,
   "shards": [
     {
       "name": "base",
@@ -17,8 +17,8 @@
         "meta_tags",
         "nsfw"
       ],
-      "bytes": 949489,
-      "sha256": "cf132ac569bea64de64f3fc4a0e2d9e77b08a15062599a4c7436acc51f2d1f0d"
+      "bytes": 452895,
+      "sha256": "2480f3669446a2dec4b25ac15fb38977051f92efc7f0df0273ab20737c4c0f64"
     },
     {
       "name": "meta",
@@ -45,8 +45,8 @@
         "在线播放平台",
         "别名"
       ],
-      "bytes": 992975,
-      "sha256": "69a1e93182c3caddb9abe2fd24086c5d0497debeac8c2eac50649d5746f8e903"
+      "bytes": 472134,
+      "sha256": "83c64719984474b348abbfee7eecc5686bc612c0647c3cf2166f4843955630ef"
     },
     {
       "name": "relations",
@@ -57,8 +57,8 @@
         "关联的动漫ID",
         "关联关系"
       ],
-      "bytes": 378752,
-      "sha256": "1cbd1a34fd1023a7a2497371cb4e53313eae7929c6acda3de52b2714a680ca9b"
+      "bytes": 35930,
+      "sha256": "75bd28f95537ab575b6029fb46ea85f7c2adb24d1181b029fe7e68e487a8aec2"
     },
     {
       "name": "stats",
@@ -73,8 +73,8 @@
         "favorite",
         "tags"
       ],
-      "bytes": 733857,
-      "sha256": "f575a37a54916a46735a1b7784a6cc7b47cac1081214220fde26899cf494f189"
+      "bytes": 485038,
+      "sha256": "e268be6bf85cada60a8a4b8ffcaa89b17d3a385ce9a9c0fe2f785d5e92f0c02f"
     },
     {
       "name": "summary",
@@ -83,8 +83,8 @@
         "sid",
         "summary"
       ],
-      "bytes": 9259394,
-      "sha256": "9e9400658abcaec28045505cba5ffe0abee29f08c09c54c3dafdb8f005e0d815"
+      "bytes": 5318813,
+      "sha256": "e0f3725c52f2bda8f4120b279e066b647e5e9f2b74619be881badd9a6d44e3ac"
     },
     {
       "name": "infobox",
@@ -93,8 +93,8 @@
         "sid",
         "infobox"
       ],
-      "bytes": 5021959,
-      "sha256": "32e7730292536d1e41ebfa5279833c49dc25a39e5cc445f2c991084f637430e0"
+      "bytes": 2595811,
+      "sha256": "12f14abd2be7044286996eb568fffe66836ef4367f4e227f28eacf6873c251e0"
     }
   ]
 }
