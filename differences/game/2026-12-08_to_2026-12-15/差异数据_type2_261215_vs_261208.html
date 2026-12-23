@@ -1,0 +1,3381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>差异对比报告 - 26年12月15日对比26年12月8日</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; }
+        .header h1 { font-size: 24px; margin-bottom: 10px; }
+        .stats { display: flex; gap: 20px; margin-top: 15px; }
+        .stat-item { background: rgba(255,255,255,0.2); padding: 15px 25px; border-radius: 8px; text-align: center; }
+        .stat-item .number { font-size: 28px; font-weight: bold; }
+        .stat-item .label { font-size: 14px; opacity: 0.9; }
+        .added-stat { background: #d4edda !important; color: #155724; }
+        .deleted-stat { background: #f8d7da !important; color: #721c24; }
+        .modified-stat { background: #fff3cd !important; color: #856404; }
+        
+        .tabs { display: flex; gap: 5px; margin-bottom: 20px; }
+        .tab { padding: 12px 24px; background: #e9ecef; border: none; border-radius: 8px 8px 0 0; cursor: pointer; font-size: 14px; transition: all 0.3s; }
+        .tab:hover { background: #dee2e6; }
+        .tab.active { background: white; color: #667eea; font-weight: bold; }
+        
+        .section { background: white; border-radius: 0 0 10px 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: none; }
+        .section.active { display: block; }
+        
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th { background: #f8f9fa; padding: 12px 10px; text-align: left; border-bottom: 2px solid #dee2e6; position: sticky; top: 0; white-space: nowrap; }
+        td { padding: 10px; border-bottom: 1px solid #eee; vertical-align: top; }
+        tr:hover { background: #f8f9fa; }
+        
+        .id-col { color: #667eea; font-weight: bold; width: 80px; }
+        .name-cn { font-weight: bold; color: #333; max-width: 200px; }
+        .name { color: #666; max-width: 200px; }
+        .summary { background: #fff3cd; padding: 8px; border-radius: 4px; font-size: 12px; color: #856404; }
+        .url-link { color: #667eea; text-decoration: none; }
+        .url-link:hover { text-decoration: underline; }
+        
+        .empty { text-align: center; padding: 40px; color: #999; }
+        
+        .filter-bar { margin-bottom: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px; }
+        .filter-bar input { padding: 8px 15px; border: 1px solid #ddd; border-radius: 5px; width: 300px; }
+        .filter-bar select { padding: 8px 15px; border: 1px solid #ddd; border-radius: 5px; }
+        
+        .back-link { display: inline-block; margin-bottom: 15px; color: #667eea; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="差异对比报告.html" class="back-link">📊 返回汇总报告</a>
+        
+        <div class="header">
+            <h1>📋 详细差异数据报告</h1>
+            <p>26年12月15日对比26年12月8日</p>
+            <div class="stats">
+                <div class="stat-item added-stat">
+                    <div class="number">48</div>
+                    <div class="label">新增</div>
+                </div>
+                <div class="stat-item deleted-stat">
+                    <div class="number">1</div>
+                    <div class="label">删除</div>
+                </div>
+                <div class="stat-item modified-stat">
+                    <div class="number">333</div>
+                    <div class="label">修改</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="tabs">
+            <button class="tab active" onclick="showSection('added')">📥 新增 (48)</button>
+            <button class="tab" onclick="showSection('deleted')">📤 删除 (1)</button>
+            <button class="tab" onclick="showSection('modified')">✏️ 修改 (333)</button>
+        </div>
+        
+        <div id="added" class="section active">
+            <div class="filter-bar">
+                <input type="text" id="searchAdded" placeholder="搜索名称或ID..." onkeyup="filterTable('added', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableAdded">
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>话数</th>
+                        <th>动画制作</th>
+                        <th>类型</th>
+                        <th>platform</th>
+                        <th>URL</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Road 96</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">闇芝居 十八期</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">I Tawt I Taw a Puddy Tat</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">和尾守积美希共度奇幻日常</td>
+                        <td class="name">尾守つみきと奇日常。</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">One Pair</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ノーマン・ザ・スノーマン ～こどもたちのひとつ星～</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Papa Zola The Movie</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">パックマン ふわふわふれんず</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Looney Tunes: Rabbits Run</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">九尾狐传：缘分的开始</td>
+                        <td class="name">구미호뎐: 연의 시작</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">荒原</td>
+                        <td class="name">Wasteland</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">The Walking Dead</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">生化危机 Fragments</td>
+                        <td class="name">バイオハザード フラグメンツ</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">SuperKitties: Su-Purr Charged</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">すみだペンギン恋愛白書</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">赛博朋克：Night City Stories</td>
+                        <td class="name">Cyberpunk: Night City Stories</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Where the Dead Go to Die</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">米奇当家</td>
+                        <td class="name">Mickey’s Home Alone</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">人匠</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Magicampers</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">地球守护灵 Music Image Video</td>
+                        <td class="name">ぼくの地球を守って ミュージック・イメージ・ビデオ～金色の時...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">云中女孩</td>
+                        <td class="name">La Fille dans les nuages</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニュー...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Rabid Rider</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">黑夜游行</td>
+                        <td class="name">ブラックナイトパレード</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">SuperKitties</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小鹿冲冲：圣诞奇遇记</td>
+                        <td class="name">Dasher</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">SuperKitties: Su-Purr Wild</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Usahana梦想成为芭蕾舞演员</td>
+                        <td class="name">ウサハナ 夢見るバレリーナ</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">A Claymation Christmas Celebra...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">顽皮辣妹安城同学</td>
+                        <td class="name">やんちゃギャルの安城さん</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大家的童谣 夕阳西下 ～代代传唱的歌～</td>
+                        <td class="name">みんなのどうよう 夕やけ小やけ 〜うたいつぎたいうた〜</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">春日暴风雨和怪兽</td>
+                        <td class="name">春の嵐とモンスター</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">药屋少女的呢喃 虚假的王妃与最后的舞台</td>
+                        <td class="name">薬屋のひとりごと 偽りの妃と最後の舞台</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Fur of Flying</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">地球守护灵 总集篇</td>
+                        <td class="name">ぼくの地球を守って 総集編完全版 ～亜梨子から、輪くんへ～</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">中华弟子规前传</td>
+                        <td class="name">中华弟子规前传</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Mickey and Minnie&#39;s Holiday So...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Handbok för superhjältar</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小屁孩日记：虎爸的最后通牒</td>
+                        <td class="name">Diary of a Wimpy Kid: The Last...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Hey A.J.!</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">普通轻音社</td>
+                        <td class="name">ふつうの軽音部</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">崔第国王</td>
+                        <td class="name">King Tweety</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">转生魔女宣告灭亡</td>
+                        <td class="name">転生魔女は滅びを告げる</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">伏魔师祓清</td>
+                        <td class="name">悪祓士のキヨシくん</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">爸爸的家</td>
+                        <td class="name">Dad’s House</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">梅蒂亚转生物语</td>
+                        <td class="name">メイデーア転生物語</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">机神战队</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+        <div id="deleted" class="section">
+            <div class="filter-bar">
+                <input type="text" id="searchDeleted" placeholder="搜索名称或ID..." onkeyup="filterTable('deleted', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableDeleted">
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>话数</th>
+                        <th>动画制作</th>
+                        <th>类型</th>
+                        <th>platform</th>
+                        <th>URL</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">月読■■■■学園</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+        <div id="modified" class="section">
+            <div class="filter-bar">
+                <input type="text" id="searchModified" placeholder="搜索修改总结或名称..." onkeyup="filterTable('modified', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableModified">
+                <thead>
+                    <tr>
+                        <th>修改总结</th>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>类型</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td><div class="summary">放送开始: [新增] 2012年3月10日; 片长: 5min 55s → 6分钟; 链接: [新增] [youtube|https:; 平台: 5; meta_tags: 新增 [&#39;WEB&#39;]; 日期: 2012-03-09 → 2012-03-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">シャケちゃん</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 猫咪达洋 不可思议剧场; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫咪达洋 不可思议剧场</td>
+                        <td class="name">猫のダヤン ふしぎ劇場</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 糙叶树的故事; 官方网站: [新增] https://www.nih; 片长: 20min → 22分钟; 平台: 3; 简介更新 (106→338字符); meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;玄幻&#39;, &#39;子供向&#39; → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;日常; 添加日期: 1947-09-25</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">糙叶树的故事</td>
+                        <td class="name">ムクの木の話</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: Inaka Nezumi to → 田舎のネズミと都会のネズミ |; 官方网站: [新增] https://www.nih; 片长: 9分 → 9分钟; 平台: 3; meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;子供向&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;子供向&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">城里老鼠和乡下老鼠</td>
+                        <td class="name">いなかねずみとまちねずみ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: 2027年 → 2027年4月; 简介更新 (414→233字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">重兵装型女高中生</td>
+                        <td class="name">重兵装型女子高生</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 板村智幸(1,3,8)、八瀬祐 → 板村智幸(1,3,8)、八瀬祐; 剪辑: 松原理恵；剪辑工作室：瀬山編集 → 松原理恵 (瀬山編集室); 原作: 西尾維新「偽物語」（講談社BO → 西尾維新『偽物語』(講談社BO</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">伪物语</td>
+                        <td class="name">偽物語</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 加藤もえ → 加藤もえ(13)、小林一三(1; 演出: 大村将司 → 大村将司(13)、野々ひな乃(; 脚本: 千葉美鈴、柿原優子、カノン → 千葉美鈴(13,17,22)、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔法姐妹露露特莉莉 第2部分</td>
+                        <td class="name">魔法の姉妹ルルットリリィ 第2クール</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: [已删除]; 片长: [新增] 7分钟; 平台: 5 → 3; 添加简介; meta_tags: [&#39;日本&#39;, &#39;原创&#39;, &#39;法国&#39;, &#39;WEB&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;]; 添加日期: 2012-06-23</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">伟大的兔子</td>
+                        <td class="name">グレートラビット</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Atomic Monster、 → 88 Pictures; 製作: [新增] Netflix Animati; meta_tags: [&#39;WEB&#39;, &#39;冒险&#39;, &#39;战斗&#39;, &#39;欧美&#39;, &#39;法国&#39; → [&#39;科幻&#39;, &#39;漫画改&#39;, &#39;战斗&#39;, &#39;冒险&#39;, &#39;法国&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">兔子武士：宫本兔编年史 第一季</td>
+                        <td class="name">Samurai Rabbit: The Usagi Chro...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://jfdb.jp; 放送开始: [已删除]; 片长: [新增] 4分钟; 平台: 5 → 3; 添加简介; meta_tags: [&#39;日本&#39;, &#39;WEB&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]; 添加日期: 2010-11-20</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">春之韵律</td>
+                        <td class="name">春のしくみ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">话数: [新增] 1; 平台: 3; meta_tags: 新增 [&#39;剧场版&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">米奇的圣诞颂歌</td>
+                        <td class="name">Mickey&#39;s Christmas Carol</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Dentsu Entertai → Sony Pictures I; 製作: Netflix、东方梦工厂 → Netflix Animati</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">飞奔去月球</td>
+                        <td class="name">Over the Moon</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: 古川英樹、佐野恵一 → 佐野恵一、古川英樹; 机械设定: [新增] 明貴美加、协力：BARNSTO; meta_tags: [&#39;OVA&#39;, &#39;后宫&#39;, &#39;战斗&#39;] → [&#39;后宫&#39;, &#39;OVA&#39;, &#39;战斗&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭 最终季</td>
+                        <td class="name">ストライク・ザ・ブラッドFINAL</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] http://www.yama; 放送开始: [已删除]; 片长: [新增] 7分钟; 平台: 5 → 3; 简介更新 (176→201字符); meta_tags: [&#39;日本&#39;, &#39;WEB&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]; 添加日期: 2023-01-27</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">无所事事北极熊</td>
+                        <td class="name">ホッキョクグマすっごくひま</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] Spirit Circle</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魂环</td>
+                        <td class="name">スピリットサークル</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">配音监督: 边江、陈锦闻 → 边江、陈锦闻[锦鲤]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">东大高武学院</td>
+                        <td class="name">东大高武学院</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">片长: 20min → 20分钟; 平台: 3; 简介更新 (105→107字符); meta_tags: [&#39;短片&#39;, &#39;惊悚&#39;, &#39;恋爱&#39;, &#39;日本&#39;, &#39;奇幻&#39;, → [&#39;剧场版&#39;, &#39;惊悚&#39;, &#39;恋爱&#39;, &#39;日本&#39;, &#39;奇幻&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">娘道成寺</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 安藤正浩、西田達三、君島繁、伊 → 安藤正浩、西田達三、君島繁、伊</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">航海王：祭典男爵与神秘岛</td>
+                        <td class="name">ONE PIECE THE MOVIE オマツリ男爵と秘密の...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: 寒竹 → 寒竹[寒竹清隆]; meta_tags: [&#39;TV&#39;, &#39;中国&#39;, &#39;原创&#39;, &#39;奇幻&#39;, &#39;子供向&#39; → [&#39;TV&#39;, &#39;奇幻&#39;, &#39;原创&#39;, &#39;战斗&#39;, &#39;子供向&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">战斗王之飓风战魂Ⅲ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 古田誠; 作画监督: [新增] 寺野勇樹(16)、鈴木祥子(1; 分镜: [新增] 金澤洪充(16,19-20); 演出: [新增] 杉生祐一(16)、横峯克昌(1; 脚本: [新增] 金澤洪充(16,19-20); ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">妄想学生会 OVA</td>
+                        <td class="name">生徒会役員共 OVA</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 田中紀衣; 别名: [新增] Akane-banashi 2; 导演: [新增] 渡辺歩; 简介更新 (256→447字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">落语朱音 第二季</td>
+                        <td class="name">あかね噺 第2期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: [新增] 寺野勇樹(3,7)、大河原晴男; 分镜: [新增] 金澤洪充(1-4,6-10,1; 剪辑: 肥田文；剪辑助手：兼重涼子；剪 → 肥田文 / 編集スタジオ：ソニ; 动画制片人: 岸本鈴吾；现场制片人：長嶺義則 → 岸本鈴吾; 录音: 田中亮；录音工作室：ワンダース → 田中亮; 录音工作室: [新增] ワンダーステーション青山; 演出: [新增] 金澤洪充(1,4,10,13...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">妄想学生会</td>
+                        <td class="name">生徒会役員共</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 坪根健太郎 / 編集スタジオ： → 坪根健太郎 / 編集スタジオ：</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员 第三季</td>
+                        <td class="name">ARIA The ORIGINATION</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Folimage、Studio → Folimage; 编剧: [已删除]; 脚本: [新增] Jacques-Rémy Gi; 製作: [新增] Folimage、Studio; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">青蛙的预言</td>
+                        <td class="name">La Prophétie des grenouilles</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 赵琳的探险日记3; 在线播放平台: [新增] 爱奇艺、腾讯视频、优酷; 播放电视台: [新增] CCTV-14、卡酷少儿; 放送开始: * → 2026年12月25日; 添加简介; meta_tags: [&#39;TV&#39;, &#39;中国&#39;] → [&#39;TV&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;中国&#39;]; 添加日期: 2026-12-25</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">赵琳的探险日记3</td>
+                        <td class="name">赵琳的探险日记Ⅲ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 欢乐好声音：圣诞舞蹈大赛; 链接: [新增] [Netflix|https:; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">欢乐好声音：圣诞舞蹈大赛</td>
+                        <td class="name">Sing: Holiday Dance-Off</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 西山茂 / オフライン編集：R → 西山茂</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员 第二季</td>
+                        <td class="name">ARIA The NATURAL</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 一石小百合、松原徳弘、尾鷲英俊 → 一石小百合、松原徳弘、尾鷲英俊</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">妙妙魔法屋</td>
+                        <td class="name">カスミン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 野間みち恵; 原作: 松田舞 → 松田舞（双葉社アクションコミッ; 导演: [新增] 鵜飼ゆうき; 总导演: [新增] 紅優[森川滋]; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">放学后归宅日常</td>
+                        <td class="name">放課後帰宅びより</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">语言: 英语 / 华语 → 英语 / 日语</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">沧海琴声</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: https://mofmofp → https://mofmofp; 放送开始: 2027年1月 → 2027年1月10日; 放送星期: [新增] 星期日; 简介更新 (66→162字符); 添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">こまどり モフモフパレード</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 一寸法師〜ちび助物語 → 一寸法師ちび助物語; 官方网站: [新增] https://www.nih; 片长: 9 min. → 10分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一寸法师：小不点的故事</td>
+                        <td class="name">一寸法師ちび助物語</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (318→321字符); meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;冒险&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">托托伊</td>
+                        <td class="name">トトイ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: グラスホッパー、オフィスオーガ → グラスホッパー、オフィスオーガ; 监修: カサヰケンイチ；人物监修：羽海 → カサヰケンイチ / キャラクタ; 脚本: 黒田洋介 → 黒田洋介(1-12); 製作: ハチクロ製作委員会（アスミック → ハチクロ製作委員会（アスミック; 音乐制作: SME Records；协力： → SME Records / 音; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蜂蜜与四叶草II</td>
+                        <td class="name">ハチミツとクローバー II</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 丹羽恭利、赵勋、田钟民(전종민 → 丹羽恭利、赵勋、田钟民(전종민; 原画: 张栽源(张载源)、延知蕙、朴美 → 张栽源(张载源)、延知蕙、朴美; 第二原画: 尾沢あとり、渡部礼子、金珍瑛、 → 尾沢あとり、渡部礼子、金珍瑛、; 色彩设计: 严必荣、华翊涛、张星宇、王梦婷 → 严必荣、华翊涛、张星宇、王梦婷; 补间动画: 费芳、岳明峰、詹满翠、吕盼盼、 → 费芳、岳明峰、詹满翠、吕盼盼...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">理想禁区</td>
+                        <td class="name">理想禁区</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 水野和則、中山勝一、帆村荘二( → 水野和則、中山勝一、帆村荘二[; 制片人: [新增] 千葉善紀; 剪辑: [新增] 岡田輝満; 动画制作: AIC → AIC、スタジオOX; 协力: [新增] アシスタント：松尾かおり、梶原; 原画: [新增] 石平信司、森友宏樹、渡辺穏寛[; 宣传: [新增] 原田悟; 录音: [新增] 録音調整：熊倉亨; 录音工作室: [新增] OPレクイエムスタ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">杀手阿一</td>
+                        <td class="name">殺し屋1 THE ANIMATION EPISODE.0</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 片长: 25min → 25分钟; 平台: 3; 简介更新 (528→68字符); meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;少年向&#39;, &#39;日常&#39; → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;少年向&#39;, &#39;日常; 添加日期: 1962-01-19</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">あっちはこっち</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 板村智幸(1,5)、数井浩子( → 板村智幸(1,5)、数井浩子(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">物语系列 第二季</td>
+                        <td class="name">〈物語〉シリーズ セカンドシーズン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 渡辺悦啓; 主题歌作曲: [新增] 篠崎あやと、橘亮祐 / 本田正; 主题歌作词: [新增] 篠崎あやと、橘亮祐 / 本田正; 主题歌演出: 神ノ木高校チアリーディング部（ → 神ノ木高校チアリーディング部（; 主题歌编曲: [新增] 篠崎あやと、橘亮祐 / 本田正; 作画监督: 小倉寛之、久保茉莉子、平塚知哉 → 小倉寛之、久保茉莉子、平塚知哉; 剪辑: [新增] 小野寺絵...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Anima Yell!</td>
+                        <td class="name">アニマエール！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 西山茂、REAL-T → 西山茂</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">玉响～more aggressive～</td>
+                        <td class="name">たまゆら～もあぐれっしぶ～</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 西山茂 / 編集助手：近藤勇二 → 西山茂 / 編集スタジオ：RE</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员 The AVVENIRE</td>
+                        <td class="name">ARIA The AVVENIRE</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">副导演: [新增] 助监督：木村延景</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小镇有你</td>
+                        <td class="name">君のいる町</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: https://animati → https://www.nih; 片长: 11分27秒 → 11分钟; 简介更新 (289→290字符); meta_tags: [&#39;日本&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">懒惰的狐狸</td>
+                        <td class="name">なまけぎつね</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">片长: 64min → 64分钟; 简介更新 (348→456字符); meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]; 添加日期: 2021-11-06</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">万千北方</td>
+                        <td class="name">幾多の北</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (334→330字符); meta_tags: [&#39;TV&#39;, &#39;日本&#39;, &#39;原创&#39;] → [&#39;喜剧&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;战斗&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">十兵卫 心形眼罩的秘密</td>
+                        <td class="name">十兵衛ちゃん -ラブリー眼帯の秘密-</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 波隆吉他; 官方网站: [新增] https://www.nih; 片长: 26分钟 → 27分钟; 添加简介; meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;]; 添加日期: 1959-09-05</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">波隆吉他</td>
+                        <td class="name">ポロンギター</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 44只猫; 官方网站: [新增] https://www.nhk; 片长: 3min → 3分钟; 简介更新 (169→190字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">44只猫</td>
+                        <td class="name">44ひきのねこ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 一寸法師ノ出世 → 一寸法師; 中文名: 一寸法师 → 一寸法师 影绘; 别名: [新增] 一寸法師ノ出世; 官方网站: [新增] https://www.nih; 片长: [新增] 3分钟; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一寸法师 影绘</td>
+                        <td class="name">一寸法師</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (58→61字符); meta_tags: [&#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;CM&#39;, &#39;日常&#39; → [&#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;CM&#39;, &#39;日常&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">キリンのお天気ママさん</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;OVA&#39;] → [&#39;日本&#39;, &#39;OVA&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">闪耀计划</td>
+                        <td class="name">きらめき☆プロジェクト</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: 金子志津枝；副人设：森田莉奈 → 金子志津枝</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">异世界魔王与召唤少女的奴隶魔术Ω</td>
+                        <td class="name">異世界魔王と召喚少女の奴隷魔術Ω</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 狐狸的全垒打; 别名: [新增] Seventh Inning ; 官方网站: [新增] https://www.nih; 片长: 8min → 14分钟; 平台: 3; 简介更新 (818→81字符); meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;运动&#39;, &#39;子供向&#39; → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;运动&#39;, &#39;子供向</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">狐狸的全垒打</td>
+                        <td class="name">きつねのホームラン王</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 西山茂 / 編集助手：坪根健太 → 西山茂 / 編集スタジオ：タバ</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员</td>
+                        <td class="name">ARIA The ANIMATION</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 中川洋未; 别名: [新增] Kakunaru Ue wa </div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">既然要画恋爱漫画</td>
+                        <td class="name">描くなるうえは</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">背景美术: 草薙（伊藤友沙、伊東広道、後藤 → 草薙（伊藤友沙、伊東広道、後藤</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">田中君总是如此慵懒</td>
+                        <td class="name">田中くんはいつもけだるげ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 匿名玩家; 片长: [新增] 103分钟; 脚本: [新增] 王巍; 製作: [新增] 广东广视传媒有限公司、广州海汇; 话数: [新增] 1; ...还有1项变化; 添加简介; 添加日期: 2027-01-08</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">匿名玩家</td>
+                        <td class="name">匿名玩家</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 潮月一也、八瀬祐樹 → 潮月一也(1)、八瀬祐樹(2); 原作: 蒼樹うめ（芳文社「まんがタイム → 蒼樹うめ (芳文社「まんがタイ; 演出: 八瀬祐樹、新房昭之 → 八瀬祐樹(1)、新房昭之(NC</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描 沙英・寻 毕业篇</td>
+                        <td class="name">ひだまりスケッチ 沙英・ヒロ 卒業編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: 集英社『YOUNG YOU』編 → 集英社『YOUNG YOU』編; 监修: 人物监修：羽海野チカ；衣装監修 → キャラクター監修：羽海野チカ ; 脚本: 黒田洋介 → 黒田洋介(1-24,L,F); 製作: ハチクロ製作委員会（アスミック → ハチクロ製作委員会（アスミック; 设定: 设定补助：都築裕佳子；映像设计 → サブデザイン：都築裕佳子 / ; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蜂蜜与四叶草</td>
+                        <td class="name">ハチミツとクローバー</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 鈴木博文、清水恵子、沼田誠也、 → 鈴木博文、清水恵子、沼田誠也、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">斩首循环 蓝色学者与戏言跟班</td>
+                        <td class="name">クビキリサイクル 青色サヴァンと戯言遣い</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: 2027年1月 → 2027年1月5日; 放送星期: [新增] 星期二; 美术监督: [新增] 平良晴香（平良晴佳）; 添加日期: 2027-01-05</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">用锅子挡子弹的同时</td>
+                        <td class="name">鍋に弾丸を受けながら</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: [新增] 見岳章; 主题歌作词: [新增] あさくらせいら; 主题歌演出: [新增] KAE; 主题歌编曲: [新增] 見岳章; 企画: [新增] 和田豊、尾形英夫; 分镜: [新增] 出﨑統; 制片人: [新增] 吉田祥三、関正博、出崎哲; 剪辑: [新增] 尾形治敏、伊藤勇喜子; 动画制作: [新增] デュウ、マジックバス; 动画检查: [新增] 村上暢康(1,2)、関口重晴(;...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">华星夜曲</td>
+                        <td class="name">華星夜曲</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 小学館ミュージック&amp;デジタルエ; 主题歌作曲: [新增] OP1-4 中村由利 | ED; 主题歌作词: [新增] OP1-4 AZUKI七 | ; 主题歌演出: [新增] OP1-4 GARNET CR; 主题歌编曲: [新增] OP1-4 古井弘人 | ED; 人物原案: [已删除]; 作画监督: [新增] 長森佳容、斉藤和也、岡辰也、이; 分镜: [新增] 奥脇雅晴、千...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">MÄR 魔法世界</td>
+                        <td class="name">MÄR-メルヘヴン-</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">背景美术: 潘婧、裴露、袁露娟、戴佩、梁宇 → 潘婧、裴露、袁露娟、戴佩、梁宇</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">《崩坏：星穹铁道》二周年特别动画：「不虚此行」</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 高野橋寿里、都丸保、兼高里圭、 → 高野橋寿里、都丸保、兼高里圭、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">奇招百出的维多利亚</td>
+                        <td class="name">手札が多めのビクトリア</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 板村智幸(1,9)、小俣真一( → 板村智幸(1,9)、小俣真一(; 原画: 綾部美穂、潮月一也、重松佐和子 → 綾部美穂、潮月一也、重松佐和子</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">电波女与青春男</td>
+                        <td class="name">電波女と青春男</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">背景美术: 竜美堂 (山内由香、飯塚惠美香 → 竜美堂 (山内由香、飯塚惠美香</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">烟花</td>
+                        <td class="name">打ち上げ花火、下から見るか？横から見るか？</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: The Square | 広場 → 在平壤中心呼唤爱 | The </div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">广场</td>
+                        <td class="name">광장</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 相澤昌弘[相澤伽月]、岩倉和憲 → 相澤昌弘[相澤伽月]、岩倉和憲; 简介更新 (283→279字符); meta_tags: [&#39;TV&#39;, &#39;小说改&#39;, &#39;日本&#39;] → [&#39;科幻&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">宇宙战舰山本洋子</td>
+                        <td class="name">それゆけ! 宇宙戦艦ヤマモト・ヨーコ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 男と女と犬 → MAN and WOMAN and DOG; 别名: Otoko to Onna t → 男と女と犬; 片长: 3min → 3分钟; 简介更新 (34→198字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">MAN and WOMAN and DOG</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">播放电视台: [新增] AT-X･カンテレ･TOKYO; 放送开始: 2027年1月 → 2027年1月7日; 放送星期: [新增] 星期四; 话数: * → 12; ...还有1项变化; 添加日期: 2027-01-07</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一式小姐想要知晓恋爱。</td>
+                        <td class="name">一式さんは恋を知りたい。</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">非常小子马鸣加</td>
+                        <td class="name">非常小子马鸣加</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 岡野智志、池田健一 → 株式会社アスラフィルム（岡野智; 摄影: 岡野智志、池田健一 → 株式会社アスラフィルム（岡野智; 第二原画: 火鸟动画 → 火鸟动画(暁); 色彩设计: 火鸟动画、門馬里美 → 火鸟动画(暁)、門馬里美; 补间动画: 火鸟动画 → 火鸟动画(暁); ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">羽球小子</td>
+                        <td class="name">羽球小子</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 阿梅莉的形而上学 | アメリと → 阿梅莉的形而上学 | アメリと; 制片人: [新增] Claire La Combe; 剪辑: [新增] Ludovic Versace; 协力: [新增] Canal+、France T; 原作: [新增] Amélie Nothomb; 宣传: [新增] France Inter、Té; 导演: Maïlys VALLADE、 → Maïlys Va...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">你好，爱美丽</td>
+                        <td class="name">Amélie et la métaphysique des ...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 西澤真也、河島久美子、松崎嘉克 → 西澤真也、河島久美子、松崎嘉克; 原画: 秋竹斉一、飯田遥、石川拓見、う → 秋竹斉一、飯田遥、石川拓見、う; meta_tags: [&#39;WEB&#39;, &#39;日本&#39;, &#39;漫画改&#39;, &#39;科幻&#39;, &#39;青年 → [&#39;科幻&#39;, &#39;日本&#39;, &#39;漫画改&#39;, &#39;青年向&#39;, &#39;WE</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">愚者之夜</td>
+                        <td class="name">フールナイト</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: 承制公司：上海美术电影制片厂、 → 承制公司：上海美术电影制片厂、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">中国奇谭 第二季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©「死して生きるSSS級ハンタ; 播放电视台: [新增] フジテレビ「+Ultra」; 放送开始: 2027年1月 → 2027年1月6日; 放送星期: [新增] 星期三; 链接: [新增] [X|https://x.co; ...还有2项变化; meta_tags: [&#39;TV&#39;, &#39;日本&#39;, &#39;奇幻&#39;, &#39;战斗&#39;, &#39;小说改&#39; → [&#39;TV&#39;, &#39;日本&#39;, &#39;奇幻...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">SSS级重生猎人</td>
+                        <td class="name">死して生きるSSS級ハンター</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 龍輪直征(1-2)、高橋丈夫( → 龍輪直征(1-2)、高橋丈夫(; 演出: 龍輪直征(1-7)、間島崇寛( → 龍輪直征(1-7)、間島崇寛(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">学生会也有洞！</td>
+                        <td class="name">生徒会にも穴はある！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">片长: [新增] 2分钟; meta_tags: 新增 [&#39;科幻&#39;, &#39;短片&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">我ハ機ナリ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Peacock; 播放结束: [新增] 2026-12-17; 放送星期: [新增] Thursday; 链接: [新增] [IMDB|https://w; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">泰迪熊</td>
+                        <td class="name">Ted: The Animated Series</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">录音: 吴睍、唐小糖 → 吴睍(吴晛)、唐小糖(糖小糖)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">剑网3·侠肝义胆沈剑心</td>
+                        <td class="name">剑网3·侠肝义胆沈剑心</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: * → 2027年</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">冒牌炼金术师</td>
+                        <td class="name">ニセモノの錬金術師</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 伊藤良明、進藤里子[新房昭之] → 伊藤良明(前)、進藤里子[新房; 演出: 板村智幸、宮本幸裕 → 板村智幸(前)、宮本幸裕(后); 脚本: 長谷川菜穂子、大嶋実句 → 長谷川菜穂子(前)、大嶋実句(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描×SP</td>
+                        <td class="name">ひだまりスケッチ×SP</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: 艺画开天、数字怪兽、北京灵魂石 → 艺画开天、数字怪兽[数字怪兽影</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">灵笼 上半季</td>
+                        <td class="name">灵笼:INCARNATION 上半季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 佐野恵一、古川英樹; 原作: 三雲岳斗(電撃文庫／KADOK → 三雲岳斗（電撃文庫刊）; 导演: [新增] 山本秀世; 机械设定: 明貴美加 協力：BARNSTO → 明貴美加、协力：BARNSTO; 系列构成: 吉野弘幸 　 構成協力：三雲岳 → 吉野弘幸; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭 III</td>
+                        <td class="name">ストライク・ザ・ブラッド III</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加简介; meta_tags: [&#39;OVA&#39;, &#39;小说改&#39;] → [&#39;科幻&#39;, &#39;日本&#39;, &#39;OVA&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">宇宙战舰山本洋子Ⅱ</td>
+                        <td class="name">それゆけ! 宇宙戦艦ヤマモト・ヨーコⅡ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">色彩设计: いわみみか → いわみみか。</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">八爪小英雄</td>
+                        <td class="name">たこやきマントマン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 万相之王; 在线播放平台: [新增] 爱奇艺; 放送开始: * → 2026年12月27日; 放送星期: [新增] 星期日; 简介更新 (57→174字符); meta_tags: [&#39;中国&#39;, &#39;WEB&#39;] → [&#39;战斗&#39;, &#39;玄幻&#39;, &#39;小说改&#39;, &#39;中国&#39;, &#39;WEB; 添加日期: 2026-12-27</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">万相之王</td>
+                        <td class="name">万相之王</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 碎片; 别名: [新增] カケラ; 官方网站: [新增] https://ahouten; 放送开始: 2016 → 2016年7月25日; 片长: [新增] 9分钟; 链接: [新增] [vimeo|https://; ...还有2项变化; 添加简介; 添加日期: 2016-07-25</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">碎片</td>
+                        <td class="name">Fragments</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: Shuugou no Kang → 小学校・算数科シリーズ 集合の; 片长: [新增] 20分钟; 平台: 3; 简介更新 (43→99字符); meta_tags: [&#39;短片&#39;, &#39;校园&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39; → [&#39;剧场版&#39;, &#39;校园&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">集合の考え</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">话数: * → 12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">野生的大魔王出现了！第二季</td>
+                        <td class="name">野生のラスボスが現れた！第2期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: 2027年1月 → 2027年1月9日; 放送星期: [新增] 星期六; 添加日期: 2027-01-09</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">阿尔卡纳蒂亚</td>
+                        <td class="name">アルカナディア</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">链接: [新增] [X|https://x.co; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">真･武士传 剑勇传说 第二季</td>
+                        <td class="name">真･侍伝 YAIBA 第2期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: A VALORANT SHORT FILM → OPERATION NIGHTFALL; 中文名: 无畏契约 短篇电影 → 夜临行动; 官方网站: [新增] https://www.ope; 放送开始: [已删除]; 片长: [新增] 24分钟; 话数: [已删除]; ...还有1项变化; 平台: 5 → 3; 添加简介; meta_tags: [&#39;游戏改&#39;] → [&#39;剧场版&#39;, &#39;游戏...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">夜临行动</td>
+                        <td class="name">OPERATION NIGHTFALL</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">脚本: [新增] Charles M. Schu</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">这就是美国，查理布朗</td>
+                        <td class="name">This Is America, Charlie Brown</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 大家的童谣 我是海之子 ～大家一起唱的歌～; 官方网站: [新增] https://columbi; 放送开始: [已删除]; 平台: 1 → 2; 简介更新 (97→128字符); meta_tags: [&#39;日本&#39;, &#39;原创&#39;, &#39;MV&#39;, &#39;音乐&#39;, &#39;子供向&#39; → [&#39;日本&#39;, &#39;OVA&#39;, &#39;原创&#39;, &#39;音乐&#39;, &#39;子供向; 添加日期: 2015-07-22</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大家的童谣 我是海之子 ～大家一起唱的歌～</td>
+                        <td class="name">みんなのどうよう われは海の子 〜みんなでうたううた〜</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">哔哩楼逸闻录</td>
+                        <td class="name">哔哩楼逸闻录</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 梶原一騎(作) 、川崎のぼる(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">巨人之星 剧场版</td>
+                        <td class="name">巨人の星 劇場版</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 青山充、山田起生、冨田与四一、 → 青山充、山田起生、冨田与四一、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">光之美少女 Max Heart</td>
+                        <td class="name">ふたりはプリキュア Max Heart</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">播放结束: [新增] 2026年9月28日; 话数: * → 20</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">米妮欢乐屋：星级宠物酒店</td>
+                        <td class="name">Minnie&#39;s Bow-Toons: Pet Hotel</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Weed Road Pictu → Reel FX Animati; 製作: Netflix → Netflix Animati</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">荒野老友记</td>
+                        <td class="name">Back to the Outback</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Netflix Animati → Blue Spirit Stu; 製作: [新增] Netflix Animati; meta_tags: [&#39;WEB&#39;, &#39;原创&#39;, &#39;欧美&#39;] → [&#39;原创&#39;, &#39;欧美&#39;, &#39;WEB&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蓝眼武士</td>
+                        <td class="name">Blue Eye Samurai</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: 三雲岳斗 (電撃文庫／KADO → 三雲岳斗（電撃文庫刊）; 机械设定: [新增] 明貴美加、协力：BARNSTO</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭 消失的圣枪篇</td>
+                        <td class="name">ストライク・ザ・ブラッド 消えた聖槍篇</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Les Armateurs、V → Cartoon Saloon; 製作: [新增] Les Armateurs、V</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">凯尔经的秘密</td>
+                        <td class="name">The Secret of Kells</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">片长: [新增] 1分钟; 添加简介; meta_tags: [&#39;剧场版&#39;, &#39;日本&#39;] → [&#39;短片&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">花</td>
+                        <td class="name">FLOWER</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 歩いてみっか！ → 歩いてみっか!; 官方网站: [新增] https://www.nhk; 片长: 2min → 2分钟; 简介更新 (78→100字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">歩いてみっか!</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: やぐちひろこ、児玉亮、渡部里美 → やぐちひろこ、児玉亮、渡部里美</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">偶像活动! 第二年</td>
+                        <td class="name">アイカツ!2年目</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">播放电视台: [新增] Channel 4; 放送开始: [新增] 2012年12月24日; 平台: 3 → 1; 简介更新 (262→264字符); meta_tags: [&#39;剧场版&#39;] → [&#39;TV&#39;, &#39;英国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">雪人与雪犬</td>
+                        <td class="name">The Snowman and the Snowdog</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 秘密关卡 第二季; 放送开始: * → 2027年夏; 话数: * → 10; meta_tags: 新增 [&#39;游戏改&#39;, &#39;短片集&#39;, &#39;WEB&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">秘密关卡 第二季</td>
+                        <td class="name">Secret Level Season 2</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: Aqua Timez(OP1) → OP1 Aqua Timez ; 主题歌作词: 太志(OP1)、網本ナオノブ( → OP1 太志 / OP2 網本; 主题歌演出: Aqua Timez(OP1) → OP1 Aqua Timez ; 主题歌编曲: Aqua Timez(OP1) → OP1 Aqua Timez ; 作画监督: 伊藤嘉之(OP1/2,ED1/ → 伊藤嘉之(1,2...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">驭星者 闪亮的拓人</td>
+                        <td class="name">STAR DRIVER 輝きのタクト</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (182→168字符); meta_tags: [&#39;日本&#39;, &#39;OVA&#39;, &#39;漫画改&#39;] → [&#39;校园&#39;, &#39;恋爱&#39;, &#39;日本&#39;, &#39;OVA&#39;, &#39;漫画改</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">十九岁</td>
+                        <td class="name">NINETEEN 19</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 新房昭之/帆村壮二(1,2,5 → 新房昭之(1,13)/帆村壮二</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魂狩</td>
+                        <td class="name">The Soul Taker 〜魂狩〜</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 長井龍雪(1-2)、木下大悟( → 長井龍雪(1-2)、木下大悟(; 演出: 長井龍雪(1)、桜美かつし(2 → 長井龍雪(1)、桜美かつし(2</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">某暗部的少女共栖</td>
+                        <td class="name">とある暗部の少女共棲</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (132→298字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蝙蝠杀手</td>
+                        <td class="name">ムルシエラゴ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">播放电视台: [新增] TOKYO MX; 放送开始: 2027年1月 → 2027年1月10日; 放送星期: [新增] 星期日; 添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">我与悠兄！</td>
+                        <td class="name">俺と悠兄！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: 三雲岳斗 (電撃文庫／KADO → 三雲岳斗（電撃文庫刊）; 机械设定: 明貴美加 協力：BARNSTO → 明貴美加、协力：BARNSTO</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭 IV</td>
+                        <td class="name">ストライク・ザ・ブラッド IV</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: 2027年1月 → 2027年1月12日; 放送星期: [新增] 星期二; 话数: * → 12; 添加日期: 2027-01-12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人...</td>
+                        <td class="name">異世界でチート能力を手にした俺は、現実世界をも無双する～レベ...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 小熊可罗; 别名: [新增] Korochan, the L; 官方网站: [新增] https://www.nih; 片长: 10min → 13分钟; 平台: 3; 简介更新 (99→101字符); meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;日常&#39; → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;日常</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小熊可罗</td>
+                        <td class="name">こぐまのコロちゃん</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: [已删除]; 製作: [新增] Metro-Goldwyn-M</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">夜班灰姑娘</td>
+                        <td class="name">Swing Shift Cinderella</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 平台: 3; meta_tags: 新增 [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一寸法师</td>
+                        <td class="name">一寸法師</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 紺野直幸 / 友岡新平 / 潮; 作画监督: アニメーションディレクター：友 → 紺野直幸 / 友岡新平 / 潮; 分镜: [新增] 紺野直幸 / 友岡新平 / 大; 动画制作: SHAFT → SHAFT、スタジオパストラル; 原作: 中山文十郎、緋賀ゆかり → 中山文十郎・緋賀ゆかり; 导演: 紺野直幸 → 紺野直幸 / 友岡新平 / 大; 监制: [新增] ジェンコ; ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Shina Dark ～黑月之王与苍碧月之公主～</td>
+                        <td class="name">シャイナ・ダルク 〜黒き月の王と蒼碧の月の姫君〜</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: 新增 [&#39;日本&#39;, &#39;奇幻&#39;, &#39;冒险&#39;, &#39;WEB&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔法游戏</td>
+                        <td class="name">魔法遊戯 飛び出す!!ハナマル大冒険</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">编剧: Bill Berg / Mil → Bill Berg、Milt ; 话数: [新增] 1; 平台: 2; meta_tags: 新增 [&#39;OVA&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">布鲁托的圣诞树</td>
+                        <td class="name">Pluto&#39;s Christmas Tree</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">宣传: 早坂優希、三木真由美、髙橋咲紀 → 早坂優希、三木真由美、髙橋咲紀</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">随兴旅-That&#39;s Journey-</td>
+                        <td class="name">ざつ旅-That&#39;s Journey-</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] 新米奇妙妙屋; 动画制作: Mikros Animatio → Mikros Animatio</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">米奇妙妙屋+</td>
+                        <td class="name">Mickey Mouse Clubhouse+</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 小小的恋爱物语 琪琪和莎莉初恋的四季</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小小的恋爱物语 琪琪和莎莉初恋的四季</td>
+                        <td class="name">小さな恋のものがたり チッチとサリー初恋の四季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [已删除]; 链接: [新增] [nicovideo|http; 添加简介; meta_tags: [&#39;OVA&#39;] → [&#39;日本&#39;, &#39;OVA&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小学生诱拐预防 由美危险啊！</td>
+                        <td class="name">小学生の誘拐防止 ユミちゃんあぶないよ！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: BORDERLESS HAPP → わたしの名はオオタフクコ～小さ; meta_tags: 新增 [&#39;日本&#39;, &#39;WEB&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">小さな幸せを、地球の幸せに。</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] Dengeki Daisy</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">爱情接合器</td>
+                        <td class="name">電撃デイジー</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 福田道生(1,8,10)、森義 → 福田道生(1,8,10)、森義</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">再见绝望先生</td>
+                        <td class="name">さよなら絶望先生</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 片长: [新增] 3分钟; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一寸法师</td>
+                        <td class="name">一寸法師</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Marvel&#39;s Spidey and His Amazing Friends Season 5 → Marvel&#39;s Spidey and His Amazing Friends Season 5: Rescue Webs</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蜘蛛侠与他的神奇朋友们 第五季</td>
+                        <td class="name">Marvel&#39;s Spidey and His Amazin...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 预防结核; 官方网站: [新增] https://animati; 片长: 29min → 29分钟; 添加简介; meta_tags: [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">预防结核</td>
+                        <td class="name">結核豫防</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 沈霏(OP)、钱志宏、孙乐、陈 → 沈霏(OP)、钱志宏、孙乐、陈; 背景美术: 陈智慧、刘杨、杨嘉怡、李超、毕 → 陈智慧、刘杨、杨嘉怡、李超、毕</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">帝王攻略</td>
+                        <td class="name">帝王攻略</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 芦野芳晴(1-3)、笹木信作( → 芦野芳晴(1-3)、笹木信作(; 背景美术: インスパイア―ド (千賀智恵、 → インスパイア―ド (千賀智恵、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔法少女小圆</td>
+                        <td class="name">魔法少女まどか☆マギカ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">话数: [新增] 1</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">布鲁托的惊喜包裹</td>
+                        <td class="name">Pluto&#39;s Surprise Package</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;OVA&#39;] → [&#39;日本&#39;, &#39;OVA&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">教科书没教的事</td>
+                        <td class="name">教科書にないッ!</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: The Bat | Komor → かふもり | The Bat ; 官方网站: [新增] https://www.nih; 片长: 10分钟 → 6分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">不知羞耻的蝙蝠</td>
+                        <td class="name">かうもり</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (174→173字符); meta_tags: [&#39;原创&#39;, &#39;WEB&#39;] → [&#39;WEB&#39;, &#39;原创&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Hikari Journeys</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">美术设计: 场景设定：全百峰、张伊、王磊 → 场景设定：金百峰、张伊、王磊</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水豚汤馆</td>
+                        <td class="name">水豚汤馆</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">幸福小镇 春岛篇</td>
+                        <td class="name">幸福小镇 第一季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片: [已删除]; 宣传: [新增] 宣传统筹：陶欣</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">非常小子马鸣加 第二季</td>
+                        <td class="name">非常小子马鸣加 第二季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: [新增] Canal+、Ciné+、Fr; 製作: [新增] Dargaud Media、W</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">亚卡里的奇妙之旅</td>
+                        <td class="name">Yakari : La Grande Aventure</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: 王军、刘伟、李天泽、李古月、侯 → 王绍飞、叶建辉、顾青青、沈贵稳; 原画: 格斗原画设计：赵津辉；原画：赵 → 格斗原画设计：赵津辉；原画：赵; 录音工作室: [新增] 北斗企鹅工作室、上海领声文化传</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">星游记之风暴法米拉</td>
+                        <td class="name">星游记之风暴法米拉</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">色彩设计: 丸山美江子、高井紳治、店橋真弓 → 丸山美江子、高井紳治、店橋真弓; meta_tags: [&#39;OVA&#39;, &#39;奇幻&#39;, &#39;日本&#39;, &#39;漫画改&#39;] → [&#39;日本&#39;, &#39;奇幻&#39;, &#39;OVA&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">暴走魔法公主</td>
+                        <td class="name">でたとこプリンセス</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">平台: 3; meta_tags: 新增 [&#39;剧场版&#39;, &#39;美国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大土狼的落败</td>
+                        <td class="name">Coyote Falls</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 猫咪达洋 日本之旅; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫咪达洋 日本之旅</td>
+                        <td class="name">猫のダヤン 日本へ行く</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 三维制作：曹喜民、莫明松、刘波; 企画: 陈桂林 → 策划：陈桂林; 作画监督: [新增] 修型作监：李仲梅; 制片: [已删除]; 剪辑: [已删除]; 原画: 小井、张利家、张帆、蔡海兵、葛 → 小井、张利家、张帆、蔡海兵、葛; 摄影: [新增] 合成：安淑雪、李文浩、林丽芳、; 摄影监督: [新增] 后期导演：高一鑫; 演出: [新增] 执行导演：刘可欣; 监制: [新...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">马拉松王子</td>
+                        <td class="name">马拉松王子</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 今木宏明、永川桃子、ムラオミノ → 今木宏明(1-7,9,11,1; 分镜: 京極義昭(1,20)、児谷直樹 → 京極義昭(1)、古川順康(2,; 原画: [新增] 乘田拓茂(OP)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">乌鸦不择主</td>
+                        <td class="name">烏は主を選ばない</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;剧场版&#39;] → [&#39;科幻&#39;, &#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">超越时空爱丽丝</td>
+                        <td class="name">A・LI・CE</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">其他: https://weibo.c → 梁宏嘉、毛毛; 背景美术: 美术：张传兵、郑州[郑洲]、郭 → 美术：张传兵、郑州(郑洲)、郭; 链接: [新增] [微博|https://wei; meta_tags: [&#39;中国&#39;, &#39;短片&#39;] → [&#39;短片&#39;, &#39;中国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">英雄莫问出处，只待凯旋归来！</td>
+                        <td class="name">英雄莫问出处，只待凯旋归来！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] 狐の嫁入り; 导演: [新增] クロッキー; 放送开始: [新增] 2017年4月1日; 片长: 10min 38s → 10分钟; ...还有1项变化; 平台: 5; 简介更新 (203→216字符); meta_tags: 新增 [&#39;日本&#39;, &#39;WEB&#39;]; 日期: 2017-03-31 → 2017-04-01</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">きつねの嫁入り</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;TV&#39;, &#39;后宫&#39;, &#39;恋爱&#39;, &#39;日本&#39;, &#39;漫画改&#39; → [&#39;后宫&#39;, &#39;TV&#39;, &#39;恋爱&#39;, &#39;日本&#39;, &#39;漫画改&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">伪恋</td>
+                        <td class="name">ニセコイ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 梶原一騎(作) 、川崎のぼる(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">巨人の星 宿命の対決</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">补间动画: 飯野誠（飯野まこと）、石塚裕介 → 飯野誠（飯野まこと）、石塚裕介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">心灵游戏</td>
+                        <td class="name">マインド・ゲーム</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 渡辺悦啓、武右ェ門 [第2話 ; CG 导演: [新增] 佐々木研太郎 [第2話 - O; 主题歌作曲: [新增] OzaShin / 睦月周平; 主题歌作词: [新增] 畑亜貴; 主题歌演出: 沼倉愛美、白石晴香 → 鴨居つばめ（CV：沼倉愛美）、; 主题歌编曲: [新增] OzaShin / 睦月周平; 作画监督: [新增] 伊澤珠美、杉田まるみ（I.G新; 分镜: [新...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">我家的女仆太烦人了！</td>
+                        <td class="name">うちのメイドがウザすぎる！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Magic: The Gathering animated series → Planeswalker; 添加中文名: 鹏洛客; 放送开始: * → 2027年; 链接: [新增] [Netflix|https:</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">鹏洛客</td>
+                        <td class="name">Planeswalker</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 近藤一英(1)、石倉賢一(2) → 近藤一英(前)、石倉賢一(前); 原作: 蒼樹うめ（芳文社「まんがタイム → 蒼樹うめ (芳文社「まんがタイ; 演出: 遠藤晋(1)、石倉賢一(1-2 → 遠藤晋(前)、石倉賢一(前/后</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描×☆☆☆ 特别篇</td>
+                        <td class="name">ひだまりスケッチ×☆☆☆ 特別編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (271→703字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">映画ドラえもん のび太の蒸気時間車</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Netflix Animati → Titmouse; 导演: [新增] Hyun Joo Song、A; 总导演: [新增] Hyun Joo Song; 执行制片人: [新增] Echo Wu、Ali Won; 播放结束: [新增] 2024年12月5日; 脚本: [新增] James Hamilton、; 製作: [新增] Titmouse、Netfli; 音乐: [新增] Br...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">珍翠·周与黑社会</td>
+                        <td class="name">Jentry Chau vs. The Underworld</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: 太田美知彦 → 太田美知彦 / UTA; 主题歌作词: 山田ひろし → 山田ひろし / AKIRA; 主题歌演出: 宮﨑歩・谷本貴義 → 宮﨑歩・谷本貴義 / WILD</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">数码宝贝30周年纪念：我们选出的最佳冒险</td>
+                        <td class="name">僕らが選んだベストアドベンチャー</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">製作: Nadasdy Film Ha → Nadasdy Film Ha</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">惺惺相惜</td>
+                        <td class="name">Sauvages</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 宮谷里沙、渡部里美、中島里恵、 → 宮谷里沙、渡部里美、中島里恵、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">偶像活动 on Parade! Dream Story</td>
+                        <td class="name">アイカツオンパレード! ドリームストーリー</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 汽车的发展; 官方网站: [新增] https://animati; 简介更新 (452→453字符); meta_tags: [&#39;日本&#39;, &#39;原创&#39;, &#39;日常&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;日常&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">汽车的发展</td>
+                        <td class="name">汽車の發達</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 豚平和猿吉; 官方网站: [新增] https://animati; 片长: [新增] 8分钟; 简介更新 (40→41字符); 添加日期: 1932-06-01</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">豚平和猿吉</td>
+                        <td class="name">漫画 豚平と猿吉</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 乔巴迷你动画</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">乔巴迷你动画</td>
+                        <td class="name">CHOPPER’s</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: [已删除]; 製作: [新增] Rembrandt Films</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">马罗</td>
+                        <td class="name">Munro</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: [已删除]; 製作: Netflix → Netflix Animati</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">温德尔和怀尔德</td>
+                        <td class="name">Wendell &amp; Wild</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Millimages、Stud → Millimages、Toon; 製作: [新增] Millimages、Stud</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">拉斯卡尔</td>
+                        <td class="name">Lascars</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 笹木信作(1,7,14,18, → 笹木信作(1,7,14,18,</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">3月的狮子</td>
+                        <td class="name">3月のライオン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 川村幸祐、鈴木幸江、松岡秀明、 → 川村幸祐、鈴木幸江、松岡秀明、; 分镜: 宇田鋼之介(25-26)、畑博 → 宇田鋼之介(25-26)、畑博; 演出: 篠原ぱらこ(25)、宇田鋼之介 → 篠原ぱらこ(25,33)、宇田; 脚本: うえのきみこ(25-26)、か → うえのきみこ(25-26)、か; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">乱马1/2 第三季</td>
+                        <td class="name">らんま1/2 第3期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: [新增] AWOKI、杉坂天汰 / mi; 主题歌作词: [新增] 杉坂天汰 / mikito(み; 主题歌演出: こみっくがーるず (CV.赤尾 → こみっくがーるず（CV.赤尾ひ; 主题歌编曲: [新增] AWOKI / mikito(; 剪辑: [新增] 坪根健太郎; 副导演: [新增] 助監督：中西和也; 动画制作: [新增] Nexus; 动画检查: [新增] 齋藤未亨、鄭...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">漫画女孩</td>
+                        <td class="name">こみっくがーるず</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: 中山卓也、福田順、髙橋咲紀、清 → 中山卓也、福田順、髙橋咲紀[高</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">你好，我是受心上人所托来做恋爱药的魔女。</td>
+                        <td class="name">どうも、好きな人に惚れ薬を依頼された魔女です。</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: 范心仪，王智超、范心仪 → 范心仪 / 王智超、范心仪; 主题歌作词: 何佳乐、雷秋艳，月藏、雷秋艳 → 何佳乐、雷秋艳 / 月藏、雷秋; 主题歌演出: 何佳乐，醉雪 → 何佳乐 / 醉雪; 主题歌编曲: 王智超，王智超 → 王智超 / 王智超; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">山河社稷图</td>
+                        <td class="name">山河社稷图</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 山川拓己; 其他: [新增] 2027年3月26日劇場先行; 放送开始: [新增] 2027年夏; 话数: [新增] *; ...还有1项变化; 平台: 1; 添加简介; meta_tags: [&#39;日本&#39;, &#39;漫画改&#39;, &#39;战斗&#39;, &#39;冒险&#39;] → [&#39;TV&#39;, &#39;日本&#39;, &#39;漫画改&#39;, &#39;战斗&#39;, &#39;冒险&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">黄金神威 最终章 暴走列车篇</td>
+                        <td class="name">ゴールデンカムイ 最終章 暴走列車編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画检查: 大田明日香、山田美雪、名和誉弘 → 大田明日香、山田美雪、名和誉弘</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">组长女儿与照料专员</td>
+                        <td class="name">組長娘と世話係</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: [已删除]; 简介更新 (133→134字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘的电梯</td>
+                        <td class="name">ふしぎなエレベーター</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (64→374字符); meta_tags: [&#39;TV&#39;, &#39;日本&#39;] → [&#39;TV&#39;, &#39;日本&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">幻仙沙蜜仔</td>
+                        <td class="name">おねがい！サミアどん</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©GoTLAC / ™SIE; 人物设定: [新增] 岡崎能士; 动画制作: [新增] 神風動画; 协力: [新增] In Association ; 监制: [新增] Produced by HAY; 链接: [新增] [X|https://x.co; 音乐: [新增] 井内啓二; 音响监督: [新增] 岩浪美和; 音效: [新增] 小山恭正; ...还有6项变化...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">对马岛之魂 冥人奇谭</td>
+                        <td class="name">Ghost of Tsushima 冥人奇譚</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: Samurai → 侍 | SAMURAI; 片长: [新增] 8分钟; 添加简介; meta_tags: [&#39;剧场版&#39;, &#39;日本&#39;] → [&#39;短片&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">武士</td>
+                        <td class="name">さむらい</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 瀧川三智 / オフライン編集ス → 瀧川三智</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员 The CREPUSCOLO</td>
+                        <td class="name">ARIA The CREPUSCOLO</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.bar; 添加简介; meta_tags: [&#39;OVA&#39;] → [&#39;日本&#39;, &#39;OVA&#39;, &#39;音乐&#39;, &#39;短片集&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">MECHANO SCIENTIFIC ATTACK FORC...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 猪瀬愛美; 导演: [新增] 中澤勇一; 放送开始: 2027年1月 → 2027年1月5日; 放送星期: [新增] 星期二; ...还有1项变化; 添加日期: 2027-01-05</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">茉莉花官吏传</td>
+                        <td class="name">茉莉花官吏伝</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 地下城与小猫; 别名: [新增] Donjons &amp; Chato; 制片人: [已删除]; 动画制作: [新增] Watch Next Medi; 官方网站: [已删除]; 导演: Jérémy Guiter → Jérémy Guiter、C; 放送开始: * → 2026年12月1日; 放送星期: [新增] 星期二; 话数: 13 → 12; 链接: [新增] [Watch Ne...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">地下城与小猫</td>
+                        <td class="name">Dungeons &amp; Kittens</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: [新增] 西山茂 / 編集スタジオ：RE</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">玉响～毕业写真～</td>
+                        <td class="name">たまゆら～卒業写真～</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: 梶原一騎、川崎のぼる → 梶原一騎(作) 、川崎のぼる(; 导演: 出﨑哲、長浜忠夫 → 出崎哲、長浜忠夫</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">巨人之星 剧场版(1982)</td>
+                        <td class="name">巨人の星 (1982)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 机动奥特曼：崛起 | ULTR → ULTRAMAN：崛起 | ウ; 製作: Netflix Animati → Netflix Animati</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">奥特曼：崛起</td>
+                        <td class="name">ULTRAMAN: RISING</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 程钇衡、胡海龙、纪春磊、马玉涛 → 程钇衡、胡海龙、纪春磊、马玉涛; 原画: 陈鑫、程钇衡、杜冬莹、段冰、方 → 陈鑫、程钇衡、杜冬莹、段冰、方</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大理寺日志 第三季</td>
+                        <td class="name">大理寺日志 叁</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 浅香守生(1,10-12)、渡 → 浅香守生(1,NC/10-12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">淡岛百景</td>
+                        <td class="name">淡島百景</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Bron Studios、Ne → Bron Studios; 协力: [新增] Creative Wealth; 製作: Netflix → Netflix Animati</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">威洛比家的孩子们</td>
+                        <td class="name">The Willoughbys</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Aardman Animati → Aardman Animati; 製作: Netflix → Netflix Animati; meta_tags: [&#39;WEB&#39;, &#39;冒险&#39;, &#39;原创&#39;, &#39;喜剧&#39;, &#39;欧美&#39; → [&#39;喜剧&#39;, &#39;原创&#39;, &#39;冒险&#39;, &#39;法国&#39;, &#39;英国&#39;,</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小鸡快跑：鸡块新时代</td>
+                        <td class="name">Chicken Run: Dawn of the Nugge...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Life → Lake; 其他: [已删除]; 别名: [新增] A burial on a f; 官方网站: [新增] https://www.ste; 导演: [新增] Steven Subotnic; 片长: 3min → 4分钟; ...还有2项变化; 添加简介; meta_tags: 新增 [&#39;短片&#39;, &#39;美国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Lake</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://animati; 放送开始: [已删除]; 片长: [新增] 4分钟; 平台: 5 → 3; 简介更新 (181→182字符); meta_tags: [&#39;日本&#39;, &#39;原创&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;原创&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">AN EXPRESSION(表現)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 忍术火の玉小僧〜江戸の巻〜 → 忍術火の玉小僧・江戸の巻; 官方网站: [新增] https://www.nih; 片长: 1分钟 → 10分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">忍术火球小子：江户之篇</td>
+                        <td class="name">忍術火の玉小僧・江戸の巻</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] 弁慶対牛若; 官方网站: [新增] https://www.nih; 片长: [新增] 14分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;历史&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">弁庆对牛若丸</td>
+                        <td class="name">べんけい対ウシワカ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 机器人与少女（仮）; 别名: 100 Byou Cinema → BOMAHEAD | 100 ; 官方网站: roboshoujo.com/ → http://roboshou; 播放结束: [新增] 2011年6月19日; 放送开始: 2010-06-16 → 2010年6月17日; ...还有1项变化; 添加简介; meta_tags: [&#39;WEB&#39;] → [&#39;科幻&#39;, &#39;日本...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">机器人与少女（仮）</td>
+                        <td class="name">ロボと少女（仮）</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: la la larks、北川勝 → la la larks、北川勝; 主题歌演出: 坂本真綾、ROUND TABL → 坂本真綾、ROUND TABL; 主题歌编曲: la la larks、江口亮 → la la larks、江口亮; 人物设定: 須藤友徳、鳥井なみこ、前田千景 → 須藤友徳、鳥井なみこ、前田千景; 作画监督: 榎戸駿、坂詰嵩仁、山下祐、りお → 榎戸駿、坂詰嵩仁、...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Fate/Grand Order アニメCMシリーズ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: [新增] 筆坂明規(49)、木野目優(5; 演出: [新增] 大和田淳(49)、木野目優(5; 脚本: [新增] 柿原優子(49,52,55,5</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">药屋少女的呢喃 第三季</td>
+                        <td class="name">薬屋のひとりごと 第3期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: [新增] 1993年3月12日; 话数: [新增] 1; 平台: 3 → 1; 简介更新 (1282→181字符); meta_tags: [&#39;剧场版&#39;, &#39;欧美&#39;, &#39;音乐&#39;] → [&#39;TV&#39;, &#39;音乐&#39;, &#39;法国&#39;, &#39;欧美&#39;, &#39;短片集&#39;; 添加日期: 1993-03-12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">歌剧幻想曲</td>
+                        <td class="name">Opéra imaginaire</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 奇妙精灵之魔法宝石 → 阿古顿巴; 中文名: 奇妙精灵之魔法宝石 → 阿古顿巴; 其他: [新增] 玉珍、乌金群培; 别名: [新增] 阿古顿巴 第一季; 制片人: [新增] 曾恒; 动画制作: [已删除]; 在线播放平台: 爱奇艺、优酷 → bilibili; 导演: [新增] 吕景辉; 播放电视台: [新增] CCTV14少儿频道; 播放结束: [新增] 2019-08-13; 放送...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">阿古顿巴</td>
+                        <td class="name">阿古顿巴</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">企画: ACWF中华全国妇女联合会国际 → 策划：ACWF中华全国妇女联合; 制片: [已删除]; 制片人: [已删除]; 动画制作: [新增] 北京写乐美术艺术品有限公司; 编剧: [已删除]; 美术监督: [新增] 刘鸿良; 美术设计: [新增] 场景设计：刘鸿良、景少宗(景绍; 背景制作: [已删除]; 背景美术: [新增] 罗伟、黄高晨、梁优、宋春鹏、成; 脚本: [新增] 汤俊、马华; ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小芳进城</td>
+                        <td class="name">小芳进城</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 空海物语; 放送开始: 2012-07-08 → 2012年7月9日; 链接: [新增] [youtube|https:; meta_tags: [&#39;WEB&#39;] → [&#39;日本&#39;, &#39;历史&#39;, &#39;WEB&#39;]; 日期: 2012-07-08 → 2012-07-09</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">空海物语</td>
+                        <td class="name">空海物語</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">话数: * → 12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔法少女育成计划 restart</td>
+                        <td class="name">魔法少女育成計画 restart</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 松原理恵；剪辑工作室：瀬山編集 → 松原理恵 (瀬山編集室); 系列构成: 赤尾でこ(三重野瞳) → 赤尾でこ[三重野瞳]; 脚本: 赤尾でこ(三重野瞳) → 赤尾でこ[三重野瞳]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">荒川爆笑团2</td>
+                        <td class="name">荒川アンダー ザ ブリッジ×ブリッジ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: [新增] 古田誠(1,7-8,11,13; 分镜: [新增] 金澤洪充(1-13)、内田孝行; 摄影监督: 大泉鉱；辅佐：高橋智弘 → 大泉鉱; 演出: [新增] 工藤進(1,3,6,13)、横; 美术监督: 内藤健；辅佐：加藤三朗、大吉麗 → 内藤健; 脚本: [新增] 金澤洪充(1-13); ...还有3项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">妄想学生会＊</td>
+                        <td class="name">生徒会役員共*</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 片长: 10 min → 19分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猿正宗</td>
+                        <td class="name">猿正宗</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">话数: * → 20; 链接: [新增] [X|https://x.co</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">七叶树王国的七名骑士</td>
+                        <td class="name">マロニエ王国の七人の騎士</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (225→197字符); meta_tags: [&#39;OVA&#39;, &#39;小说改&#39;] → [&#39;科幻&#39;, &#39;日本&#39;, &#39;OVA&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">宇宙战舰山本洋子</td>
+                        <td class="name">それゆけ! 宇宙戦艦ヤマモト・ヨーコ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 日高麗(1,8,10,13,1 → 日高麗(1,8,10,13,1; 脚本: 首藤剛志(1-2,5,10-1 → 首藤剛志(1-2,5,10-1</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">战国魔神豪将军</td>
+                        <td class="name">戦国魔神ゴーショーグン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">製作: Ex Nihilo、Les C → Ex Nihilo、Les C</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">奇迹女孩</td>
+                        <td class="name">La Plus Précieuse des marchand...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 奥田泰弘(OP,1,13)、田 → 奥田泰弘(OP,1,13)、田; 分镜: 一分寸僚安[新房昭之] (1) → 一分寸僚安[新房昭之](1)、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔法少女奈叶</td>
+                        <td class="name">魔法少女リリカルなのは</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 大家的童谣 肥皂泡 ～亲子一起唱的歌～; 官方网站: [新增] https://columbi; 放送开始: [已删除]; 平台: 1 → 2; 简介更新 (97→128字符); meta_tags: [&#39;日本&#39;, &#39;原创&#39;, &#39;MV&#39;, &#39;音乐&#39;, &#39;子供向&#39; → [&#39;日本&#39;, &#39;OVA&#39;, &#39;原创&#39;, &#39;音乐&#39;, &#39;子供向; 添加日期: 2015-07-22</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大家的童谣 肥皂泡 ～亲子一起唱的歌～</td>
+                        <td class="name">みんなのどうよう しゃぼん玉 〜親子でうたううた〜</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 片长: [新增] 3分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">村祭</td>
+                        <td class="name">村祭り</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 片长: [新增] 6分; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">茶目子的一天</td>
+                        <td class="name">茶目子の一日</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: LAN、王杰锋、杨锐、何健彪、 → LAN、王杰锋、杨锐、何健彪、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">凸变英雄 LEAF</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 眩晕; 别名: [新增] 晕头转向 | 人间坏格; 简介更新 (78→38字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">眩晕</td>
+                        <td class="name">Le Vertige</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 望まぬ不死の冒険者 第2期 → 望まぬ不死の冒険者Ⅱ; 放送开始: * → 2027年4月</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">事与愿违的不死冒险者 第二季</td>
+                        <td class="name">望まぬ不死の冒険者Ⅱ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 追崎史敏、畑博之、京極尚彦、山 → 追崎史敏(1-2,5,12)、; 演出: [新增] 上田繁(1)、奥野浩行(2,1; 系列构成: 赤尾でこ(三重野瞳)； → 赤尾でこ[三重野瞳]; 脚本: [新增] 赤尾でこ[三重野瞳](1-2,; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">露蒂的玩具</td>
+                        <td class="name">アスタロッテのおもちゃ！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: きたかぜのくれたテーブルかけ → 北風のくれたテーブルかけ; 添加中文名: 北风给的桌布; 别名: [新增] きたかぜのくれたテーブルかけ; 官方网站: [新增] https://www.nih; 片长: 13min → 15分钟; 平台: 3; 简介更新 (197→215字符); meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;子供向&#39;, &#39;日常&#39;, &#39;小说改 → [&#39;剧场版&#39;, &#39;...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">北风给的桌布</td>
+                        <td class="name">北風のくれたテーブルかけ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 【偶活学园!】动画PV《HAPPY REFLECTION》</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">【偶活学园!】动画PV《HAPPY REFLECTION》</td>
+                        <td class="name">【アイカツアカデミー！】アニメーションPV『HAPPY RE...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">国歌 君之代</td>
+                        <td class="name">国歌 君か代</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: 星期六 → 星期日</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ペロペロ★スパ〜クルズ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">执行制片人: [新增] 总指挥：龚震华</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">铁鸥</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 人妻と寝取られ旅行 → 人妻と寝取られ旅行 初めての寝取られ; 话数: 2 → *</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">人妻と寝取られ旅行 初めての寝取られ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 佐藤竜雄(1-2,5,8,16 → 佐藤竜雄(1-2,5,8,16</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">机动战舰抚子号</td>
+                        <td class="name">機動戦艦ナデシコ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 3DCG制作：サンライズスタジ; CG 导演: [新增] 児玉徹郎 (ECHOES)、岩; 人物原案: [新增] 原创人物设定：KLabGame; 作画监督: [新增] 内野瑞希、尾尻進矢、粕川みゆき; 分镜: [新增] 河村智之、イジヒャン、佐藤ヒロ; 制片人: [新增] 大塚大; 剪辑: [新增] 小口理菜; 动画制作: [新增] サンライズ; 动画检查: 後山汰央 → ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">电影 Love Live! 虹咲学园校园偶像同好会 完结篇 ...</td>
+                        <td class="name">映画 ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 ...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: カロとピヨブプト「おうち」 → カロとピヨブプト; 中文名: 贺郎和皮优布：房子 → 贺郎和皮优布; 别名: Karo &amp; Piyobupt → Karo and Piyobu; 官方网站: www.yamamura-an → http://www.yama; 播放电视台: [新增] NHK「プチクレイ」; 放送开始: 1993 → 1992年; 话数: 1 → 3; ...还有2项变化...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">贺郎和皮优布</td>
+                        <td class="name">カロとピヨブプト</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 坪根健太郎；剪辑助手：新見元希 → 坪根健太郎；剪辑工作室：REA; 原作: 三雲岳斗（電撃文庫/株式会社K → 三雲岳斗（電撃文庫／株式会社K; 系列构成: 吉野弘幸；构成协力：三雲岳斗 → 吉野弘幸</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭</td>
+                        <td class="name">ストライク・ザ・ブラッド</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 坪根健太郎 / オフライン編集 → 坪根健太郎</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员 OVA ～ARIETTA～</td>
+                        <td class="name">ARIA The OVA ～ARIETTA～</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 重村建吾(全話)、肥田文(全話 → 重村建吾(全話)、肥田文(全話</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">百变之星</td>
+                        <td class="name">カレイドスター</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: デジモン完全新作アニメプロジェクト → デジモンアオノアカシ; 添加中文名: 数码宝贝青空之证; CG 导演: [新增] 大曽根悠介; Copyright: [新增] ©本郷あきよし・フジテレビ・東; 人物原案: [新增] 人物设定：南野あき[POO]; 人物设定: [新增] 动画人物设定：金久保典江; 别名: [新增] デジアオ | Digimon ; 制片人: [新增] フジテレビ、...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">数码宝贝青空之证</td>
+                        <td class="name">デジモンアオノアカシ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">平台: 3; 简介更新 (448→325字符); meta_tags: 新增 [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬骨</td>
+                        <td class="name">骨噛み</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 森田宏幸、北村真咲、阿保孝雄、 → 森田宏幸(1,3-5,7,11; 演出: 安藤貴史、小笠原一馬、河内修平 → 安藤貴史(1,5,11)、小笠; 脚本: 森下直、松本美弥子、猪爪慎一 → 森下直(1-2,5-7,11-</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">歌剧少女!!</td>
+                        <td class="name">かげきしょうじょ!!</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 島津裕行(1,7)、宮崎修治( → 島津裕行(1,7)、宮崎修治(; 演出: 大沼心(1,2,7,9,13) → 大沼心(1-2,7,9,13); 美术设计: [已删除]; 脚本: 高山カツヒコ(1-5,8,9, → 高山カツヒコ(1-5,8-9,; 设定: [新增] 武内宣之; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">夏之岚!</td>
+                        <td class="name">夏のあらし!</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (328→575字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城...</td>
+                        <td class="name">ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] Bless; 话数: * → 12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">祝福 BLESS</td>
+                        <td class="name">ブレス</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] majiko&amp;Daoko / ; 别名: [新增] The World&#39;s Fin; 放送开始: 2027年1月 → 2027年1月13日; 话数: * → 12; ...还有1项变化; 添加日期: 2027-01-13</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">世界顶尖的暗杀者转生为异世界贵族 第二季</td>
+                        <td class="name">世界最高の暗殺者、異世界貴族に転生する Season 2</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Netflix; 播放电视台: [新增] TOKYO MX、MBS、BS; meta_tags: [&#39;TV&#39;, &#39;日本&#39;, &#39;奇幻&#39;, &#39;漫画改&#39;] → [&#39;TV&#39;, &#39;奇幻&#39;, &#39;日本&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">杂用赋与术师发现自己是最强之前</td>
+                        <td class="name">雑用付与術師が自分の最強に気付くまで</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 小俣真一(1-2,4-5,11 → 小俣真一(1-2,4-5,11; 剪辑: 松原理恵；剪辑工作室：瀬山編集 → 松原理恵 (瀬山編集室); 系列构成: 赤尾でこ(三重野瞳) → 赤尾でこ[三重野瞳]; 脚本: 赤尾でこ(三重野瞳) → 赤尾でこ[三重野瞳]; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">荒川爆笑团</td>
+                        <td class="name">荒川アンダー ザ ブリッジ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Netflix Animati → ShadowMachine、E; 製作: Netflix → Netflix Animati</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">吉尔莫·德尔·托罗的匹诺曹</td>
+                        <td class="name">Guillermo del Toro&#39;s Pinocchio</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 接力棒; 导演: [新增] 北村龙平; 片长: 20 min → 64分钟; 简介更新 (593→537字符); meta_tags: [&#39;剧场版&#39;] → [&#39;科幻&#39;, &#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">接力棒</td>
+                        <td class="name">BATON</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 黑人辛吉飞（戏称） | 黑人区 → 黑人区 | 黑肤色的人在哈林; 导演: [新增] Mr. Animan; 放送开始: [新增] 2016年; 平台: 5; meta_tags: [&#39;短片&#39;, &#39;R18&#39;, &#39;美国&#39;] → [&#39;R18&#39;, &#39;美国&#39;, &#39;WEB&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Axel in Harlem</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: 3DCGチーフ：村上佳代子、高 → 數藤恵理奈、小幡幸平、早川琢眞; 动画检查: [新增] 平出差知予、岩井琴野、田中希果; 原画: [新增] 宮谷里沙、渡部里美、中島里恵、; 摄影: [新增] アニメフィルム (藤野明彦、大; 第二原画: [新增] 常定日和、中村真永、山下梨早、; 背景美术: [新增] 石田喬子、林鴻生、中川源太、酒; 色彩设计: 大塚眞純 → 大塚眞純、大塚眞純、...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">偶像活动 on Parade!</td>
+                        <td class="name">アイカツオンパレード!</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 中村一朗、丸岡功治、枡田邦彰、 → 中村一朗、丸岡功治、枡田邦彰、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">我们的重制人生</td>
+                        <td class="name">ぼくたちのリメイク</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.sun; 放送开始: [新增] 2022年3月22日; 平台: 2 → 5; 添加简介; meta_tags: [&#39;短片&#39;, &#39;校园&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39; → [&#39;校园&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;日常&#39;; 添加日期: 2022-03-22</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">教えて！カワウソ博士～お酒はどうしていけないの？</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;OVA&#39;] → [&#39;日本&#39;, &#39;OVA&#39;, &#39;游戏改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">夏色的砂时计</td>
+                        <td class="name">夏色の砂時計</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Marvel&#39;s Spidey and His Amazing Friends Season 4 → Marvel&#39;s Spidey and his Amazing Friends Season 4: Water Webs</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蜘蛛侠与他的神奇朋友们 第四季</td>
+                        <td class="name">Marvel&#39;s Spidey and his Amazin...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (626→629字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">幽游白书</td>
+                        <td class="name">幽☆遊☆白書</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: 小林ゆう / 天の妃少女合唱団 → 小林ゆう / 天の妃少女合唱団; 分镜: 武内宣之(1)、龍輪直征(2- → 武内宣之(1)、龍輪直征(2-</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">玛利亚狂热</td>
+                        <td class="name">まりあ†ほりっく</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">话数: * → 10; 链接: [新增] [Paramount+|htt; 添加简介; meta_tags: 新增 [&#39;WEB&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小凯文 第二季</td>
+                        <td class="name">Lil Kev Season 2</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: TBS：坂本香、田代秀樹、小玉 → TBS：坂本香、田代秀樹、小玉</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">轻音少女 剧场版</td>
+                        <td class="name">映画けいおん！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 尾石達也(1)、森義博(2,7 → 尾石達也(1)、森義博(2,7; 动画制作: SHAFT、スタジオパストラル → SHAFT、スタジオパストラル; 演出: 尾石達也(1)、森義博(2,7 → 尾石達也(1)、森義博(2,7; 脚本: 長谷川菜穂子(1,5,13)、 → 長谷川菜穂子(1,5,13)、; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描×365</td>
+                        <td class="name">ひだまりスケッチ×365</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: Julie Thacker S → Julie Thacker S; 製作: [新增] Paper Kite Prod</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">邓肯小镇 第一季</td>
+                        <td class="name">Duncanville Season 1</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 蝙蝠之家新历险; 别名: Bat-Family → 蝙蝠侠家族; 放送开始: 2025年11月 → 2025年11月10日; 放送星期: [新增] 星期一; 话数: * → 10; ...还有1项变化; 添加简介; meta_tags: [&#39;美国&#39;, &#39;WEB&#39;] → [&#39;喜剧&#39;, &#39;子供向&#39;, &#39;美国&#39;, &#39;WEB&#39;]; 添加日期: 2025-11-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蝙蝠之家新历险</td>
+                        <td class="name">Bat-Fam</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 梶原一騎(作) 、川崎のぼる(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">巨人の星 大リーグボール</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 古田誠; 作画监督: [新增] 松本卓也(14)、寺野勇樹(1; 分镜: [新增] 金澤洪充(14-15,17-1; 演出: [新增] 杉生祐一(14-15,17)、; 脚本: [新增] 小山知子(14)、金澤洪充(1; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">妄想学生会 OAD</td>
+                        <td class="name">生徒会役員共 OAD</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 逆面; 放送开始: 2014 → 2014年4月25日; 片长: [新增] 9分钟; meta_tags: [&#39;短片&#39;, &#39;惊悚&#39;, &#39;悬疑&#39;, &#39;日本&#39;, &#39;原创&#39;, → [&#39;惊悚&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;恐怖&#39;, &#39;少年向&#39;; 添加日期: 2014-04-25</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">逆面</td>
+                        <td class="name">逆面</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: これがUFOだ！ 空飛ぶ円盤 → これがUFOだ!空飛ぶ円盤; meta_tags: [&#39;剧场版&#39;] → [&#39;科幻&#39;, &#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">这就是UFO啊！飞翔的圆盘</td>
+                        <td class="name">これがUFOだ!空飛ぶ円盤</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: KIM BOO-YOUNG(김 → KIM BOO-YOUNG(김; 摄影: 株式会社シアン(ED)、上海福 → 株式会社シアン(ED)、上海福; 背景美术: イメージルームジロー(OP)、 → イメージルームジロー(OP)、; 补间动画: 黄湘云、胡健(胡建)、杜冠军、 → 黄湘云、胡健(胡建)、杜冠军、; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">全职法师</td>
+                        <td class="name">全职法师</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 梶原一騎(作) 、川崎のぼる(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">新巨人之星 剧场版</td>
+                        <td class="name">新・巨人の星</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: [新增] 桑原幹根(1,7)、生田目康裕; 分镜: [新增] 五十嵐卓哉(1,5,9,13); 演出: [新增] 五十嵐卓哉(1,9,13)、岡; 监修: 佐藤順一（全話）、中村隆太郎（ → 佐藤順一(全话)、中村隆太郎(; 脚本: [新增] 栗山緑[山田隆司](1,8,1; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">小魔女DoReMi 童年秘密篇</td>
+                        <td class="name">おジャ魔女どれみナ・イ・ショ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 瀧川三智 / オフライン編集ス → 瀧川三智</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水星领航员 The BENEDIZIONE</td>
+                        <td class="name">ARIA The BENEDIZIONE</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;TV&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;日常&#39;] → [&#39;TV&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;萌系&#39;, &#39;日常&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫狗宠物街</td>
+                        <td class="name">3丁目のタマ うちのタマ知りませんか?</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] サムズアップ（田中将史、渡辺輝; CG 导演: [新增] 井賀井克彦 [Piece 05; 主题歌作曲: [新增] 上松範康 / 橘尭葉; 主题歌作词: [新增] 畑亜貴 / 橘尭葉; 主题歌演出: [新增] Riryka / 妖精帝國; 主题歌编曲: [新增] 上松範康 / 橘尭葉; 作画监督: 安形佳己、渡辺真由美、岩佐とも → 安形佳己、渡辺真由美、岩佐とも; 剪辑: ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">除魔维纳斯</td>
+                        <td class="name">Venus Versus Virus</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">垂直世界之地中海美少年</td>
+                        <td class="name">垂直世界之地中海美少年</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] Hirayasumi</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">平屋小品</td>
+                        <td class="name">ひらやすみ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: Patrick Eveno、F → Patrick Eveno; 製作: [新增] Folimage、France</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">佩铃宝贝</td>
+                        <td class="name">L&#39;enfant au grelot</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©ずいの・系山冏・講談社／税金; 人物设定: [新增] 松苗はる香; 动画制作: [新增] 亜細亜堂; 原作: ずいの；作画：系山冏 → ずいの；作画：系山冏（講談社「; 在线播放平台: [新增] Netflix; 官方网站: [新增] https://zeikinh; 导演: [新增] 米田和博[米田和弘]; 播放电视台: [新增] テレ東系列・BS日テレ; 放送...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">税金买的书</td>
+                        <td class="name">税金で買った本</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nih; 片长: 6分35秒 → 7分钟; 简介更新 (58→60字符); meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">新说 嘎吱嘎吱山</td>
+                        <td class="name">新説カチカチ山</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] YouTube; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Turning Girls</td>
+                        <td class="name">ターニングガールズ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 板村智幸(1-2,9)、大石美 → 板村智幸(1-2,9)、大石美; meta_tags: [&#39;TV&#39;, &#39;后宫&#39;, &#39;奇幻&#39;, &#39;小说改&#39;, &#39;日本&#39; → [&#39;后宫&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;奇幻&#39;, &#39;小说改&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">终物语</td>
+                        <td class="name">終物語</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 松本圭太、高橋しんや、石原満、 → 松本圭太、高橋しんや、石原満、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">幸腹涂鸦</td>
+                        <td class="name">幸腹グラフィティ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 武内宣之(1-5)、福田道生( → 武内宣之(1-5)、福田道生(</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">化物语</td>
+                        <td class="name">化物語</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 丹羽恭利、佐藤寿子、塩川貴史、 → 丹羽恭利、佐藤寿子、塩川貴史、; 分镜: 佐藤順一、河本昇悟、玉川達文( → 佐藤順一、河本昇悟、玉川達文[; 演出: 河本昇悟、松本マサユキ、玉川達 → 河本昇悟、松本マサユキ、玉川達</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">不可思议星球的双胞胎公主</td>
+                        <td class="name">ふしぎ星の☆ふたご姫</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 凝视黑暗的羽毛; 导演: [新增] 辻直之; 片长: 20m → 17分钟; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]; 添加日期: 2005-08-20</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">凝视黑暗的羽毛</td>
+                        <td class="name">闇を見つめる羽根</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: [已删除]; 添加简介; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]; 日期: 2022-01-01 → 2022-08-05</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">迷你口袋里的巨大花园</td>
+                        <td class="name">ミニミニポッケの大きな庭で</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">作画监督: 井本由紀(1,6,8,10-1 → 井本由紀(1,6,8,10-1</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">悠哉日常大王 Nonstop</td>
+                        <td class="name">のんのんびより のんすとっぷ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: [新增] France Télévisi; 製作: [新增] Films Grand Hui</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">我住在凡尔赛的日子</td>
+                        <td class="name">La Vie de château : Mon enfanc...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 古田誠; 作画监督: [新增] 松本卓也(14,16-17,1; 分镜: [新增] 金澤洪充(14,16-19,2; 演出: [新增] 金子篤二(14)、立花昌之(1; 脚本: [新增] 金澤洪充(14,16-19,2; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">妄想学生会＊ OAD</td>
+                        <td class="name">生徒会役員共* OAD</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 佐野恵一; 原作: [新增] 三雲岳斗（電撃文庫／KADOK; 导演: [新增] 山本秀世; 机械设定: 明貴美加 メカニックデザイン協 → 明貴美加；机械设定协力：BAR; 系列构成: 吉野弘幸 構成協力：三雲岳斗 → 吉野弘幸; 脚本: 吉野弘幸 脚本原案：三雲岳斗 → 吉野弘幸；脚本原案：三雲岳斗; ...还有3项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭 女武神的王国篇</td>
+                        <td class="name">ストライク・ザ・ブラッド ヴァルキュリアの王国篇</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 少年队 星期三的灰姑娘; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">少年队 星期三的灰姑娘</td>
+                        <td class="name">あいつとララバイ 水曜日のシンデレラ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: 杨芮 / 道雀Bzz、畸形儿- → 杨芮 / 道雀Bzz、畸形儿-; 主题歌作词: 陈柏亦、高沛沛 / 道雀Bzz → 陈柏亦、高沛沛 / 道雀Bzz; 主题歌演出: 吉日嘎啦、杨芮、魏力斯、潘修宇 → 吉日嘎啦、杨芮、魏力斯、潘修宇; 主题歌编曲: 杨芮 / 道雀Bzz、畸形儿- → 杨芮 / 道雀Bzz、畸形儿-; 分镜: 杨雨函（分镜导演）、尹家明、吴 → 分镜导演：杨雨函(1...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">火旺</td>
+                        <td class="name">火旺</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: 丘峰、寒竹 (1-26集动画总 → 丘峰、寒竹[寒竹清隆] (1-</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">战斗王之飓风战魂Ⅱ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加简介; meta_tags: [&#39;TV&#39;, &#39;日本&#39;] → [&#39;TV&#39;, &#39;日本&#39;, &#39;日常&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫咪达洋</td>
+                        <td class="name">猫のダヤン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 帆村壮二[新房昭之] (1)、 → 帆村壮二[新房昭之](SP1); 动画制作: SHAFT、スタジオパストラル → SHAFT、スタジオパストラル; 导演: チーフディレクター：上坪亮樹； → 首席监督：上坪亮樹；监督(SP; 演出: 上坪亮樹(2) → 飯村正之(NC/SP1)、上坪; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描 特别篇</td>
+                        <td class="name">ひだまりスケッチ 特別編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 抽烟很丢脸; 别名: Tobacco wa Dasa → 未成年者喫煙防止「たばこはダサ; 放送开始: 2014 → 2014年2月14日; 链接: [新增] [youtube|https:; 添加简介; meta_tags: [&#39;短片&#39;, &#39;校园&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39; → [&#39;校园&#39;, &#39;日本&#39;, &#39;原创&#39;, &#39;子供向&#39;, &#39;日常&#39;; 添加日期: 2014-02-...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">抽烟很丢脸</td>
+                        <td class="name">たばこはダサい</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 吉澤太智(14)、石倉敬一(1 → 吉澤太智(14)、石倉敬一(1; 演出: 吉澤太智(14,17)、立田眞 → 吉澤太智(14,17,21)、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">弹珠汽水瓶里的千岁同学 第2部分</td>
+                        <td class="name">千歳くんはラムネ瓶のなか 第2クール</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] まじろ; 别名: [新增] Jirai Nan Desu </div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">你是地雷吗？地原同学</td>
+                        <td class="name">地雷なんですか？地原さん</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: 吴彦彤 → 梁社田、吴彦彤、郭鑫、刘毅、孙; 作画监督: [新增] 动画指导：刘雪、赵美、纪朝旭、; 分镜: 胡一泊、刘磊、李亮、严尉华、林 → 胡一泊、刘磊、李亮、严尉华、徐; 制片: [已删除]; 动画制作: [新增] 制作协助：毛思明、王钰寅、王冉; 原画: 董志鹏、龚秀源、胡锦桥、贾婷婷 → 陈兰、龚秀源、高源、侯佳(淳良; 摄影: [新增] 后期合成：孔令君、赵玉成、吴姗; ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">神奇阿呦之最强流星人</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">片长: 17min → 17分钟; 话数: [新增] 1; 平台: 2; 简介更新 (138→126字符); meta_tags: 新增 [&#39;日本&#39;, &#39;OVA&#39;, &#39;战斗&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">G-九</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;OVA&#39;] → [&#39;悬疑&#39;, &#39;日本&#39;, &#39;奇幻&#39;, &#39;OVA&#39;, &#39;小说改</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">梦枕貘 暮色剧场</td>
+                        <td class="name">夢枕獏 とわいらいと劇場</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;OVA&#39;, &#39;子供向&#39;, &#39;历史 → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;子供向&#39;, &#39;历史&#39;, &#39;游戏</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ボンバーマン 勇気をありがとう 私が耳になる</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">色彩设计: 江曉涵、马熙元、李世月、沈锦华 → 江曉涵[江暁涵]、马熙元、李世</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">开局就有王者账号</td>
+                        <td class="name">开局就有王者账号</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 龍輪直征(1-2,8,12)、 → 龍輪直征(1-2,8,12)、; 原画: 河口俊夫、阿部望、高橋しんや、 → 新垣一成、黒柳トシマサ、るたろ</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">即使如此小镇依然转动</td>
+                        <td class="name">それでも町は廻っている</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 彦一顿智话; 别名: Hikoichi&#39;s Wits → Hikoichi&#39;s Wits; 片长: 17min → 18分钟; 平台: 3; 简介更新 (341→57字符); meta_tags: [&#39;短片&#39;, &#39;日本&#39;, &#39;推理&#39;, &#39;子供向&#39;, &#39;日常&#39; → [&#39;剧场版&#39;, &#39;日本&#39;, &#39;推理&#39;, &#39;子供向&#39;, &#39;日常</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">彦一顿智话</td>
+                        <td class="name">彦一とんちばなし</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] The Guy She Was; 链接: [X|https://x.co → [Instagram|http</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">在意的人不是他</td>
+                        <td class="name">気になってる人が男じゃなかった</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 佐野恵一; 原作: [新增] 三雲岳斗（電撃文庫／KADOK; 导演: [新增] 山本秀世; 系列构成: [新增] 吉野弘幸; ...还有1项变化; meta_tags: [&#39;OVA&#39;, &#39;后宫&#39;, &#39;小说改&#39;, &#39;战斗&#39;] → [&#39;后宫&#39;, &#39;OVA&#39;, &#39;战斗&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">噬血狂袭 II</td>
+                        <td class="name">ストライク・ザ・ブラッド II</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;TV&#39;, &#39;日本&#39;] → [&#39;科幻&#39;, &#39;机战&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;原创&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">宇宙泰山</td>
+                        <td class="name">OKAWARI-BOY スターザンS</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作词: 秋乃零斗(畑亜貴) / mic → 秋乃零斗[畑亜貴] / mic; 动画制作: SHAFT、スタジオパストラル → SHAFT、スタジオパストラル; 导演: チーフディレクター：上坪亮樹 → 首席监督：上坪亮樹; 摄影监督: 樋口哲治 (仅第1话) → 樋口哲治(仅第1话); ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描</td>
+                        <td class="name">ひだまりスケッチ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: Atomic Monster、 → 88 Pictures; 製作: [新增] Netflix Animati; meta_tags: [&#39;WEB&#39;, &#39;冒险&#39;, &#39;战斗&#39;, &#39;欧美&#39;, &#39;法国&#39; → [&#39;科幻&#39;, &#39;漫画改&#39;, &#39;战斗&#39;, &#39;冒险&#39;, &#39;法国&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">兔子武士：宫本兔编年史 第二季</td>
+                        <td class="name">Samurai Rabbit: The Usagi Chro...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (184→183字符); meta_tags: [&#39;TV&#39;, &#39;日本&#39;, &#39;BL&#39;, &#39;漫画改&#39;] → [&#39;BL&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">25時、赤坂で</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: [新增] 米津玄師; 主题歌作词: [新增] 米津玄師; 主题歌演出: [新增] 米津玄師; 主题歌编曲: [新增] 米津玄師、トオミヨウ; 作画监督: [新增] 平林航、丸山大勝、松岡謙治、堀; 分镜: [新增] 長沼範裕; 别名: 剧场版 药师少女的独语 亡妃的 → Kusuriya no Hit; 制片人: [新增] 岩田誉生、平原唯灯、矢沢泉、森; 动画制作: TOHO an...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">剧场版 药屋少女的呢喃 亡妃的秘宝</td>
+                        <td class="name">劇場版 薬屋のひとりごと 亡妃の秘宝</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 三维背景绘制：徐少鹏、陈晓欣; 企画: 林跃辉、朱建民、闫春学、张兵 → 策划：林跃辉、朱建民、闫春学、; 制片: [已删除]; 监修: [新增] 艺术顾问：朱义海、常工、姜陆、; 美术监督: [新增] 背景美术指导：闫春学; 背景美术: [新增] 二维背景绘制：张昊明、杨广、董; 製作: [新增] 联合出品：常州仁永影视动画有限; 设定: [新增] 设计指导：徐铮、常工; ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">时空少年</td>
+                        <td class="name">时空少年</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">其他: [新增] dアニメストア、ABEMA1月; 播放电视台: [新增] TOKYO MX; 放送开始: 2027年1月 → 2027年1月9日; 放送星期: [新增] 星期六; ...还有1项变化; 添加日期: 2027-01-09</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫与龙 第二季</td>
+                        <td class="name">猫と竜 第2期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nhk; 片长: 2min → 2分钟; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">德古拉之歌</td>
+                        <td class="name">ドラキュラのうた</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 名曲与大作曲家物语; 人物设定: [新增] 宍戸久美子、柳野龍男; 分镜: [新增] 浜田和夫、石川康夫、新田征二、; 话数: *8 → 8; 简介更新 (63→64字符); meta_tags: [&#39;日本&#39;, &#39;OVA&#39;, &#39;音乐&#39;, &#39;历史&#39;] → [&#39;日本&#39;, &#39;OVA&#39;, &#39;音乐&#39;, &#39;历史&#39;, &#39;短片集</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">名曲与大作曲家物语</td>
+                        <td class="name">名曲と大作曲家物語</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] 超能战士全野公; meta_tags: [&#39;OVA&#39;] → [&#39;日本&#39;, &#39;OVA&#39;, &#39;原创&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">EXPER ZENON</td>
+                        <td class="name">エクスパーゼノン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: [新增] 林魂; 特别鸣谢: [新增] 好传动画【好傳大牛(尚游)、好; 链接: [新增] [bilibili|https</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">雾山五行</td>
+                        <td class="name">雾山五行</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 水浒1：风雪山神庙 → 林冲：风雪山神庙; 添加中文名: 林冲：风雪山神庙; 别名: [新增] 水浒1：风雪山神庙; 制片人: [新增] 曾凡预; 导演: [新增] 邹靖、黄鹤宇; 脚本: [新增] 王微; 话数: [新增] 1; ...还有2项变化; 简介更新 (56→170字符); 添加日期: 2026-12-31</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">林冲：风雪山神庙</td>
+                        <td class="name">林冲：风雪山神庙</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原画: 方叶伟、郑俊基、杜美霖、丛泰然 → 方叶伟、郑俊基、杜美霖、丛泰然; 第二原画: 黄泓杰、查泓洲、暮雪、高宇、金 → 黄泓杰、查泓洲、暮雪、高宇、金; 背景美术: 谭宽强、肖双全、任博文、洪静、 → 谭宽强、肖双全、任博文、洪静、; 色彩设计: 韩宗良、王海川、那振宇、张连根 → 韩宗良、王海川、那振宇、张连根; 补间动画: 张晓清(张晓晴)、赵雅琳、闵超 → 张晓清(张晓晴)、赵雅琳、闵...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大王饶命 第三季</td>
+                        <td class="name">大王饶命 第三季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 雲を見ていたら → 3つの雲; 添加中文名: 三朵云; 别名: Trilogy about C → 息する雲 | 雲を見ていたら ; 官方网站: [新增] https://jfdb.jp; 放送开始: [已删除]; 片长: [新增] 12分钟; 话数: 1 → 3; ...还有2项变化; 平台: 5 → 3; 添加简介; meta_tags: [&#39;日本&#39;, &#39;WEB&#39;] → [&#39;剧场版&#39;...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">三朵云</td>
+                        <td class="name">3つの雲</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 【偶活学园!】动画PV《满开! Eriento》</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">【偶活学园!】动画PV《满开! Eriento》</td>
+                        <td class="name">【アイカツアカデミー！】アニメーションPV『満開！エリオント...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 上級生（じょうきゅうせい） → 上級生; 添加中文名: 上级生; 别名: The Upper Class → みんなのうた「上級生」 | T; 官方网站: [新增] https://www.nhk; 片长: 2min → 2分钟; 简介更新 (107→81字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">上级生</td>
+                        <td class="name">上級生</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Project Blue 地球SOS → Project BLUE 地球SOS; 简介更新 (349→311字符); meta_tags: [&#39;TV&#39;, &#39;日本&#39;] → [&#39;科幻&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">蓝色计划 地球SOS</td>
+                        <td class="name">Project BLUE 地球SOS</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] MARRIAGETOXIN 2</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">婚姻剧毒 第二季</td>
+                        <td class="name">マリッジトキシン 第2期</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送开始: [新增] 2026年12月31日; 放送星期: [新增] 星期四; 添加日期: 2026-12-31</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">星门</td>
+                        <td class="name">星门</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 李豪凌 → 李豪凌、肥田文（日本版）；编辑; 摄影: 山条裕香 → 绘梦（山条裕香）; meta_tags: [&#39;WEB&#39;, &#39;中国&#39;, &#39;冒险&#39;, &#39;原创&#39;, &#39;喜剧&#39; → [&#39;科幻&#39;, &#39;喜剧&#39;, &#39;原创&#39;, &#39;战斗&#39;, &#39;冒险&#39;,</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">凸变英雄</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">动画制作: [新增] Snipple Animati; 原作: [新增] Jim Davis; 执行制片人: [新增] Dave H. Johnson; 放送星期: [新增] 星期五; 脚本: [新增] Dave H. Johnson; 製作: [新增] Alcon Entertain; 话数: * → 17; 链接: [新增] [Paramount+|htt; 音乐: [新增] Ali Shah...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">加菲猫</td>
+                        <td class="name">Garfield</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: [新增] 高铭、南征北战NZBZ / 张; 主题歌作词: [新增] 卢恒宇、南征北战NZBZ / ; 主题歌演出: [新增] 南征北战NZBZ / Tank; 主题歌编曲: [新增] 南征北战NZBZ / 张岩; 人物设定: [新增] Max&amp;Wendy、徐源勤、黄; 作画监督: [新增] 作监：黄凤、崔玉朱、尹男革、李; 分镜: [新增] 刘广喆、张传兵、姜琪、梁欣轶、; 制片人:...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">镇魂街 王国纷争篇</td>
+                        <td class="name">镇魂街 第五季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [新增] 菊池愛; 别名: [新增] Futsutsuka na A; 导演: [新增] 山﨑みつえ; 放送开始: 2027年1月 → 2027年1月10日; 放送星期: [新增] 星期日; ...还有2项变化; 添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">恶女不才，请多关照 ～雏宫蝶鼠换身传～ 第2部分</td>
+                        <td class="name">ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] Captain Future; 简介更新 (249→249字符); meta_tags: [&#39;TV&#39;, &#39;日本&#39;] → [&#39;科幻&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;小说改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">太空突击队</td>
+                        <td class="name">キャプテン・フューチャー</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] DIGITAL＠SHAFT (; CG 导演: 高野慎也 → 高野慎也(1-10)、島久登(; 主题歌作曲: [新增] 神前暁 (MONACA) / ; 主题歌作词: [新增] 田淵智也 / さユり; 主题歌演出: [新增] 西川貴教 / さユり; 主题歌编曲: [新增] 神前暁 (MONACA) / ; 人物设定: 滝山真哲、山村洋貴 → 滝山真哲・山村洋貴; 企画: 岩上...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Fate/EXTRA Last Encore</td>
+                        <td class="name">Fate/EXTRA Last Encore</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: おだやか → おだやか(odyk); 原画: おだやか/倉員千晶/宝丼（宝井 → おだやか(odyk)/倉員千晶</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">影色舞</td>
+                        <td class="name">【Official Music Video】影色舞 / My...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] http://www.yama; 放送开始: [已删除]; 片长: [新增] 3分钟; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">淡水</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">播放电视台: [新增] Channel 4; 放送开始: [新增] 1982年12月26日(英国); 片长: 26 分钟 → 26分钟; 平台: 3 → 1; 简介更新 (372→374字符); meta_tags: [&#39;剧场版&#39;] → [&#39;TV&#39;, &#39;英国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">雪人</td>
+                        <td class="name">The Snowman</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">中文名: 富山观光 Anime Project → 富山观光动画计划; 别名: 富山观光动画计划 → 富山观光 Anime Proj; 简介更新 (389→385字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">富山观光动画计划</td>
+                        <td class="name">富山観光アニメプロジェクト</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 3D制作：丸尾健士、島久登、酒; 主题歌作曲: [新增] OP3 釣俊輔 / OP4 田; 主题歌作词: [新增] OP3 YUKI / OP4 ; 主题歌演出: [新增] OP3 YUKI / OP4 ; 主题歌编曲: [新增] OP3 YUKI、玉井健二、百; 作画监督: 潮月一也(23,25,OP1- → 潮月一也(23,25,OP1/; 分镜: 大谷肇(23,34,4...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">3月的狮子 第二季</td>
+                        <td class="name">3月のライオン 第2シリーズ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 新山田小蜜子; meta_tags: [&#39;TV&#39;, &#39;日本&#39;] → [&#39;校园&#39;, &#39;TV&#39;, &#39;日本&#39;, &#39;漫画改&#39;, &#39;日常&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">新山田小蜜子</td>
+                        <td class="name">こっちむいてみい子</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 一个千变万化的行星 | Pha → 一个千变万化的行星 | Pha; meta_tags: [&#39;OVA&#39;] → [&#39;科幻&#39;, &#39;日本&#39;, &#39;奇幻&#39;, &#39;OVA&#39;, &#39;短片集</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一颗千变万化的行星</td>
+                        <td class="name">ファンタスマゴリア</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: しぎのあきら[鴫野彰]、高本宣 → しぎのあきら[鴫野彰]、高本宣</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">连我小镇</td>
+                        <td class="name">LINE TOWN</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">分镜: 森義博、石倉賢一 → 森義博(前)、石倉賢一(后); 演出: 森義博、石倉賢一 → 森義博(前)、石倉賢一(后); 脚本: 与口奈津江、長谷川菜穂子 → 与口奈津江(前)、長谷川菜穂子</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">向阳素描×365 特别篇</td>
+                        <td class="name">ひだまりスケッチ×365 特別編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片: [已删除]; 动画制作: [新增] 制作协助：毛思明、王钰寅、王冉; 脚本: 刘北（编剧），谢筱禹（编剧助理 → 刘北（编剧）; 製作: 优扬(天津)动漫文化传媒有限公 → 优扬(天津)动漫文化传媒有限公; 音响: [新增] 音频制作：唯优印象（北京）文化; ...还有2项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">神奇阿呦</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 大力太郎の無茶修業 → 大力太郎の無茶修行; 别名: Mighty Taro&#39;s R → 大力太郎の武者無茶修行 | M; meta_tags: [&#39;剧场版&#39;] → [&#39;剧场版&#39;, &#39;日本&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大力太郎的武士修行</td>
+                        <td class="name">大力太郎の無茶修行</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌作曲: 文颖秋，Koshin(胡臻) → 文颖秋 / Koshin(胡臻; 主题歌作词: 曹德智、郭德紫毅，曹德智、付茂 → 曹德智、郭德紫毅 / 曹德智、; 主题歌演出: 张韶涵(張韶涵)，徐佳莹 → 张韶涵(張韶涵) / 徐佳莹; 主题歌编曲: 文颖秋、赵瑟，三谷秀甫 → 文颖秋、赵瑟 / 三谷秀甫; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">斗罗大陆 第六季</td>
+                        <td class="name">斗罗大陆 第六季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showSection(name) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.getElementById(name).classList.add('active');
+            event.target.classList.add('active');
+        }
+        
+        function filterTable(type, keyword) {
+            const table = document.getElementById('table' + type.charAt(0).toUpperCase() + type.slice(1));
+            if (!table) return;
+            const rows = table.getElementsByTagName('tbody')[0].getElementsByTagName('tr');
+            const kw = keyword.toLowerCase();
+            for (let row of rows) {
+                let text = '';
+                for (let cell of row.cells) {
+                    text += cell.textContent.toLowerCase() + ' ';
+                }
+                row.style.display = text.includes(kw) ? '' : 'none';
+            }
+        }
+    </script>
+</body>
+</html>

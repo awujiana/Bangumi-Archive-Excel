@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>差异对比报告 - 26年12月15日对比26年12月8日</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; }
+        .header h1 { font-size: 24px; margin-bottom: 10px; }
+        .stats { display: flex; gap: 20px; margin-top: 15px; }
+        .stat-item { background: rgba(255,255,255,0.2); padding: 15px 25px; border-radius: 8px; text-align: center; }
+        .stat-item .number { font-size: 28px; font-weight: bold; }
+        .stat-item .label { font-size: 14px; opacity: 0.9; }
+        .added-stat { background: #d4edda !important; color: #155724; }
+        .deleted-stat { background: #f8d7da !important; color: #721c24; }
+        .modified-stat { background: #fff3cd !important; color: #856404; }
+        
+        .tabs { display: flex; gap: 5px; margin-bottom: 20px; }
+        .tab { padding: 12px 24px; background: #e9ecef; border: none; border-radius: 8px 8px 0 0; cursor: pointer; font-size: 14px; transition: all 0.3s; }
+        .tab:hover { background: #dee2e6; }
+        .tab.active { background: white; color: #667eea; font-weight: bold; }
+        
+        .section { background: white; border-radius: 0 0 10px 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: none; }
+        .section.active { display: block; }
+        
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th { background: #f8f9fa; padding: 12px 10px; text-align: left; border-bottom: 2px solid #dee2e6; position: sticky; top: 0; white-space: nowrap; }
+        td { padding: 10px; border-bottom: 1px solid #eee; vertical-align: top; }
+        tr:hover { background: #f8f9fa; }
+        
+        .id-col { color: #667eea; font-weight: bold; width: 80px; }
+        .name-cn { font-weight: bold; color: #333; max-width: 200px; }
+        .name { color: #666; max-width: 200px; }
+        .summary { background: #fff3cd; padding: 8px; border-radius: 4px; font-size: 12px; color: #856404; }
+        .url-link { color: #667eea; text-decoration: none; }
+        .url-link:hover { text-decoration: underline; }
+        
+        .empty { text-align: center; padding: 40px; color: #999; }
+        
+        .filter-bar { margin-bottom: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px; }
+        .filter-bar input { padding: 8px 15px; border: 1px solid #ddd; border-radius: 5px; width: 300px; }
+        .filter-bar select { padding: 8px 15px; border: 1px solid #ddd; border-radius: 5px; }
+        
+        .back-link { display: inline-block; margin-bottom: 15px; color: #667eea; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="差异对比报告.html" class="back-link">📊 返回汇总报告</a>
+        
+        <div class="header">
+            <h1>📋 详细差异数据报告</h1>
+            <p>26年12月15日对比26年12月8日</p>
+            <div class="stats">
+                <div class="stat-item added-stat">
+                    <div class="number">76</div>
+                    <div class="label">新增</div>
+                </div>
+                <div class="stat-item deleted-stat">
+                    <div class="number">1</div>
+                    <div class="label">删除</div>
+                </div>
+                <div class="stat-item modified-stat">
+                    <div class="number">84</div>
+                    <div class="label">修改</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="tabs">
+            <button class="tab active" onclick="showSection('added')">📥 新增 (76)</button>
+            <button class="tab" onclick="showSection('deleted')">📤 删除 (1)</button>
+            <button class="tab" onclick="showSection('modified')">✏️ 修改 (84)</button>
+        </div>
+        
+        <div id="added" class="section active">
+            <div class="filter-bar">
+                <input type="text" id="searchAdded" placeholder="搜索名称或ID..." onkeyup="filterTable('added', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableAdded">
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>话数</th>
+                        <th>动画制作</th>
+                        <th>类型</th>
+                        <th>platform</th>
+                        <th>URL</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">驯兔记</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">云初令</td>
+                        <td class="name">云初令</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">埃内斯托</td>
+                        <td class="name">エルネスト</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">死亡解剖</td>
+                        <td class="name">ヴィタール</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔鬼武器２：重返地球</td>
+                        <td class="name">Fortress 2: Re-Entry</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大叔局特工 第一季</td>
+                        <td class="name">The Man from U.N.C.L.E. Season...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">岚电</td>
+                        <td class="name">嵐電</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">えちなな</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">烏ヶ丘Don’t be shy!!</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫狗大战3：爪爪集结！</td>
+                        <td class="name">Cats &amp; Dogs 3: Paws Unite!</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">鬼4虐</td>
+                        <td class="name">สี่แพร่ง</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">奥特曼列传60</td>
+                        <td class="name">ウルトラマン列伝60</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">末端</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">去见小洋葱的母亲</td>
+                        <td class="name">ペコロスの母に会いに行く</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">13骇人游戏</td>
+                        <td class="name">13 เกมส์สยอง</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">白箱</td>
+                        <td class="name">SHIROBAKO</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">天堂的故事</td>
+                        <td class="name">ヘヴンズ ストーリー</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">LoveLive!虹咲学园学园偶像同好会 9th Live!...</td>
+                        <td class="name">ラブライブ！虹ヶ咲学園スクールアイドル同好会 9th Liv...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">豚鼠系列：下水道的美人鱼</td>
+                        <td class="name">ザ・ギニーピッグ マンホールの中の人魚</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大叔局特工 第四季</td>
+                        <td class="name">The Man from U.N.C.L.E. Season...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大叔局特工 第二季</td>
+                        <td class="name">The Man from U.N.C.L.E. Season...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">针锋对决</td>
+                        <td class="name">Burning rivalry อัคคีรา</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ウルトラヒーローズEXPO 2021 ニューイヤーフェスティ...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫狗大战</td>
+                        <td class="name">Cats &amp; Dogs</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">极度恐慌</td>
+                        <td class="name">Outbreak</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">寒流</td>
+                        <td class="name">寒流</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">三心两性</td>
+                        <td class="name">ハッシュ!</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大叔局特工 第三季</td>
+                        <td class="name">The Man from U.N.C.L.E. Season...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">西线归来</td>
+                        <td class="name">The Road Back</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">西线无战事</td>
+                        <td class="name">All Quiet on the Western Front</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">源力江湖</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">舞台剧「咒术回战」-涉谷事变 后篇-</td>
+                        <td class="name">舞台「呪術廻戦」-渋谷事変 後編-</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">白发魔女传</td>
+                        <td class="name">白髮魔女傳</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">騒がしい楽園</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">海边电影院</td>
+                        <td class="name">海辺の映画館―キネマの玉手箱</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">《重返未来：1999》音乐会「众声漫游夜」</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">索拉里斯星</td>
+                        <td class="name">Солярис</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">斯嘉丽小姐探案集第七季</td>
+                        <td class="name">Miss Scarlet Season 7</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">猫狗大战2：珍珠猫复仇</td>
+                        <td class="name">Cats &amp; Dogs: The Revenge of Ki...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">花筐</td>
+                        <td class="name">花筐/HANAGATAMI</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">亿万次荡漾</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">玉面金刚再显神通</td>
+                        <td class="name">The Return of the Man from U.N...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">单挑荒野：火之章</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">上阳赋</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">悲伤假期</td>
+                        <td class="name">サッド ヴァケイション</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">迅雷先锋</td>
+                        <td class="name">Man&#39;s Best Friend</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">望川十年</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">剑归</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">女子高中生水泥藏尸案</td>
+                        <td class="name">コンクリート</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">流星侠</td>
+                        <td class="name">The Meteor Man</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">伪装恋爱</td>
+                        <td class="name">나의 유죄인간</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">寅次郎的故事13：寅次郎失恋记</td>
+                        <td class="name">男はつらいよ 寅次郎恋やつれ</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">失乐园挽歌</td>
+                        <td class="name">サウダーヂ</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">功夫</td>
+                        <td class="name">功夫</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">高校教师生存日记</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">睨めば恋</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">家庭私小说</td>
+                        <td class="name">M/OTHER</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔鬼武器</td>
+                        <td class="name">Fortress</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">初音未来 魔法未来 2026</td>
+                        <td class="name">初音ミク「マジカルミライ 2026」</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">女帝 シーズン2</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">麻衣的日常</td>
+                        <td class="name">まいちゃんの日常 血肉の館</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">くらまし屋稼業</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">接吻</td>
+                        <td class="name">接吻</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">まちとあかり</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">空中之花 长冈花火物语</td>
+                        <td class="name">この空の花 長岡花火物語</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">今日もカレーですか？２</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたので...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">西线无战事</td>
+                        <td class="name">All Quiet on the Western Front</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">13宗罪</td>
+                        <td class="name">13 Sins</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">アラフォー賢者の異世界生活ラジオ</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ゆげたつらん</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">秘密特工</td>
+                        <td class="name">The Man from U.N.C.L.E.</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">外星追缉令</td>
+                        <td class="name">Fire in the Sky</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">微笑符</td>
+                        <td class="name">Smiley</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">六指琴魔</td>
+                        <td class="name">六指琴魔</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">原野四十九日</td>
+                        <td class="name">野のなななのか</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+        <div id="deleted" class="section">
+            <div class="filter-bar">
+                <input type="text" id="searchDeleted" placeholder="搜索名称或ID..." onkeyup="filterTable('deleted', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableDeleted">
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>话数</th>
+                        <th>动画制作</th>
+                        <th>类型</th>
+                        <th>platform</th>
+                        <th>URL</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">索拉里斯星</td>
+                        <td class="name">Солярис</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+        <div id="modified" class="section">
+            <div class="filter-bar">
+                <input type="text" id="searchModified" placeholder="搜索修改总结或名称..." onkeyup="filterTable('modified', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableModified">
+                <thead>
+                    <tr>
+                        <th>修改总结</th>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>类型</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] SixTONES; 添加简介; 添加日期: 2027-01-12</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ハボウの轍 公安調査官・テロを防ぐ公務員</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Paramount+ with; 放送星期: [新增] 星期一; 日期: 2025-07-11 → 2025-07-13</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">嗜血法医：杀魔复生 第一季</td>
+                        <td class="name">Dexter: Resurrection Season 1</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (771→769字符); meta_tags: [&#39;小说改&#39;, &#39;中国&#39;, &#39;有声剧&#39;] → [&#39;中国&#39;, &#39;小说改&#39;, &#39;有声剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">三国演义有声剧</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 金曜日; 添加日期: 2027-01-29</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ナイト・テイルズ・クラブ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: Metro-Goldwyn-M → Metro-Goldwyn-M</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">星际之门</td>
+                        <td class="name">Stargate</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] M!LK; 添加日期: 2027-01-17</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ディアマミー 俺たちの母ちゃんは、殺された。</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Sanne Wohlenber; 导演: [新增] Toby Haynes; 执行制片人: [新增] Steven Moffat、P; 编剧: [新增] Steven Moffat; 音乐: [新增] Murray Gold; ...还有2项变化; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士2010圣诞特别篇</td>
+                        <td class="name">Doctor Who: 2010 A Christmas C...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] 张哲洙; 平台: 6001 → 3; meta_tags: [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;同性&#39;] → [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;BL&#39;, &#39;同性&#39;, &#39;华语; 添加日期: 2026-12-26</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">新生</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Phil Collinson; 导演: [新增] James Strong; 执行制片人: [新增] Russell T Davie; 编剧: [新增] Russell T Davie; 音乐: [新增] Murray Gold; ...还有2项变化; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士2007圣诞特别篇</td>
+                        <td class="name">Doctor Who: 2007 Voyage of the...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] This is LAST; 添加简介; 添加日期: 2027-01-06</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">週刊連載Fの大罪</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">简介更新 (804→802字符); meta_tags: [&#39;日本&#39;, &#39;电视剧&#39;, &#39;漫画改&#39;, &#39;同性&#39;] → [&#39;同性&#39;, &#39;日本&#39;, &#39;漫画改&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">杀死你的旅程</td>
+                        <td class="name">あなたを殺す旅</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 星期三; meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;剧情&#39;, &#39;欧美&#39; → [&#39;剧情&#39;, &#39;欧美&#39;, &#39;漫画改&#39;, &#39;电视剧&#39;, &#39;科幻; 日期: 2026-10-14 → 2026-10-13</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">幻视任务</td>
+                        <td class="name">VisionQuest</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Phil Collinson; 导演: [新增] Euros Lyn; 执行制片人: [新增] Russell T Davie; 编剧: [新增] Russell T Davie; 音乐: [新增] Murray Gold; ...还有2项变化; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士2006圣诞特别篇</td>
+                        <td class="name">Doctor Who: 2006 The Runaway B...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;动作&#39;, &#39;欧美&#39; → [&#39;冒险&#39;, &#39;动作&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;; 日期: 2026-02-27 → 2026-02-26</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">帝王计划：怪兽遗产 第二季</td>
+                        <td class="name">Monarch: Legacy of Monsters Se...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: [新增] John Trumper; 摄影: [新增] Douglas Slocomb; 音乐: [新增] Quincy Jones</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">意大利任务</td>
+                        <td class="name">The Italian Job</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 欺心计划 → 欺心计划 | 獵心計劃 | H; 链接: [微博|https://wei → [微博|https://wei; 添加日期: 2026-12-18</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">猎心计划</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">浮浪雲2</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Peacock; meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;喜剧&#39;, &#39;欧美&#39;] → [&#39;喜剧&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;美国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">泰迪熊</td>
+                        <td class="name">Ted</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">副导演: [新增] 田维煦、丁建德、邵峰、马超</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">过把瘾</td>
+                        <td class="name">过把瘾</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">平台: 1 → 6002; meta_tags: [&#39;喜剧&#39;, &#39;日本&#39;, &#39;爱情&#39;, &#39;电视剧&#39;] → [&#39;日本&#39;, &#39;喜剧&#39;, &#39;爱情&#39;, &#39;电影&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">那些年，我们一起追的女孩</td>
+                        <td class="name">あの頃、君を追いかけた</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] フルコース / 上田桃夏; 音乐: [新增] 文倉けい</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">私がひとりで生きてくなんて</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">执行制片人: [新增] Russell T Davie; 编剧: Russell T. Davi → Russell T. Davi; meta_tags: [&#39;冒险&#39;, &#39;剧情&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39; → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;剧情&#39;, &#39;欧美&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第四季</td>
+                        <td class="name">Doctor Who (series 4)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 金曜日; 音乐: [新增] 伊藤明日香; 添加日期: 2027-02-05</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ハードボイルド・マタタビ・ビバップ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: [新增] Sven Budelmann; 原作: [新增] Erich Maria Rem; 导演: [新增] Edward Berger; 摄影: [新增] James Friend; 编剧: [新增] Lesley Paterson; 音乐: [新增] Volker Bertelma; ...还有3项变化; 日期: 2022-09-29 → 2022-10-28</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">西线无战事</td>
+                        <td class="name">Im Westen nichts Neues</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 谁说老二次元不能结婚 第二季 → 谁说老二次元不能结婚！ 第二季; 录音: [新增] 康康、涛涛; 放送星期: [新增] 星期二; 编剧: [新增] 控控; 链接: [猫耳|] → [猫耳|https://www; 音乐: [新增] 顾淳谕; ...还有2项变化; 简介更新 (165→232字符); 添加日期: 2026-12-08</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">谁说老二次元不能结婚！ 第二季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">录音: [新增] 涛涛; 放送星期: [新增] 星期四; 监制: [新增] 嘉一; 编剧: [新增] 南禅; 链接: [新增] [猫耳|https://www; ...还有2项变化; 简介更新 (120→169字符); 添加日期: 2026-12-17</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">豪门养子重生日常 第一季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">内容更新</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">高门深户</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加日期: 2027-01-13</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">うたおや</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">平台: 1 → 6002; meta_tags: [&#39;恐怖&#39;, &#39;日本&#39;, &#39;电视剧&#39;] → [&#39;日本&#39;, &#39;电影&#39;, &#39;恐怖&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">咒怨：白老妇</td>
+                        <td class="name">呪怨 白い老女</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">执行制片人: [新增] Steven Moffat; 编剧: Steven Moffat,M → Steven Moffat,M; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第五季</td>
+                        <td class="name">Doctor Who (series 5)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] ITV1; 放送星期: [新增] 星期日; meta_tags: [&#39;犯罪&#39;, &#39;电视剧&#39;, &#39;英国&#39;, &#39;剧情&#39;, &#39;欧美&#39; → [&#39;剧情&#39;, &#39;惊悚&#39;, &#39;欧美&#39;, &#39;犯罪&#39;, &#39;电视剧&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">最后一票</td>
+                        <td class="name">Frauds</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] アンメット ある脳外科医の日記; 放送星期: [新增] 星期一; 添加简介; 添加日期: 2027-01-04</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">アンメット ある脳外科医の日記 続編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] 最愛你的那十年 | Decad; meta_tags: [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;BL&#39;, &#39;同性&#39;] → [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;BL&#39;, &#39;同性&#39;, &#39;华语; 添加日期: 2026-12-24</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">最爱你的那十年</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] 給食ボーイズ; 导演: [新增] 綾部真弥、田口桂; 编剧: [新增] 永森裕二</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">おいしい給食 season4</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 提灯看刺刀 → 提灯看刺刀 | 刺燈 | Ha; 导演: [新增] 花卷心菜; 放送星期: [新增] 星期四、星期五; 编剧: [新增] 花卷心菜、李素; 链接: [微博|https://wei → [微博|https://wei; ...还有2项变化; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">刺灯</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 《Winx Club》; 导演: [新增] Lisa James Lars; 执行制片人: [新增] Brian Young、Jud; 编剧: [新增] Brian Young、Spe; ...还有1项变化; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;] → [&#39;电视剧&#39;, &#39;欧美&#39;, &#39;动画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔法俏佳人</td>
+                        <td class="name">Fate: The Winx Saga</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 星期三; meta_tags: [&#39;电视剧&#39;, &#39;英国&#39;, &#39;欧美&#39;, &#39;惊悚&#39;, &#39;影视改 → [&#39;影视改&#39;, &#39;惊悚&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;英国</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">坟场回路</td>
+                        <td class="name">Down Cemetery Road</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: Donald De Line、 → De Line Picture; 原作: William Hanna、J → William Hanna、J; 摄影: Peter James (ci → Peter James; 编剧: 约书亚·斯特宁、杰弗里·文堤米 → Brad Copeland、J; ...还有1项变化; 平台: 2 → 6002; 简介更新 (82→84字符); meta_t...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">瑜伽熊</td>
+                        <td class="name">Yogi Bear</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] Keith Boak / Eu; 执行制片人: [新增] Russell T Davie; 编剧: [新增] Russell T Davie; meta_tags: [&#39;加拿大&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国 → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;, &#39;加拿大</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第一季</td>
+                        <td class="name">Doctor Who (series 1)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">编剧: 冨岡淳広、樋口達人、森地夏美、 → 冨岡淳広、樋口達人、森地夏美、</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">角醒猎人 欧米茄号角</td>
+                        <td class="name">角醒ハンター オメガホーン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;奇幻&#39;, &#39;小说改&#39;, &#39;中国&#39;] → [&#39;中国&#39;, &#39;奇幻&#39;, &#39;小说改&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">爵迹·临界天下</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [已删除]; 官方网站: [新增] https://www.nhk; 放送星期: [新增] 星期二; 编剧: 長田育恵 → 長田育恵、米内山陽子、高羽彩、; 音乐: [新增] 三宅純; ...还有2项变化; 添加日期: 2027-01-19</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">デンジャラス</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加日期: 2027-01-09</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">カフネ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 谁说老二次元不能结婚 第一季 → 谁说老二次元不能结婚！ 第一季; 录音: [新增] 天天; 编剧: [新增] 两人; 音乐: [新增] 顾淳毓; 日期: 2025-08-17 → 2025-08-27</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">谁说老二次元不能结婚！ 第一季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">类型: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ウルトラマンコスモスナイト～20th Anniversary...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;犯罪&#39;, &#39;电视剧&#39;, &#39;美国&#39;, &#39;剧情&#39;, &#39;欧美&#39; → [&#39;剧情&#39;, &#39;欧美&#39;, &#39;犯罪&#39;, &#39;电视剧&#39;, &#39;美国&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">亢奋</td>
+                        <td class="name">Euphoria</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] Swagcky / Macic</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">私があなたといる理由2〜グアムを訪れた８人の男女の10日間〜</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">平台: 1 → 6002; meta_tags: [&#39;恐怖&#39;, &#39;日本&#39;, &#39;电视剧&#39;] → [&#39;日本&#39;, &#39;电影&#39;, &#39;恐怖&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">咒怨：黑少女</td>
+                        <td class="name">呪怨 黒い少女</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: Marvel comics；A → Marvel comics；A; 片长: 151分钟 → 150分钟、151分钟（中国大; 编剧: Michael Waldron → Stephen McFeely</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">复仇者联盟5</td>
+                        <td class="name">Avengers: Doomsday</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">片长: [新增] 1h38min; 平台: 1 → 6002</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">放送禁止 我的三个妻子</td>
+                        <td class="name">放送禁止 ぼくの3人の妻</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片国家: [新增] 美国; 放送星期: [新增] 星期二; 类型: [新增] 喜剧; 语言: [新增] 英语; ...还有1项变化; 日期: 2025-11-04 → 2025-11-03</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">诉讼女王</td>
+                        <td class="name">All&#39;s Fair</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Prime Video; meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;动作&#39;, &#39;欧美&#39;, &#39;惊悚&#39; → [&#39;动作&#39;, &#39;惊悚&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;美国&#39;; 日期: 2022-07-01 → 2022-06-30</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">终极名单</td>
+                        <td class="name">The Terminal List</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] ソニック vs メタルソニック; 官方网站: [新增] https://www.son; 链接: [新增] [日文官网|https://s; 添加简介; meta_tags: 新增 [&#39;美国&#39;, &#39;电影&#39;, &#39;游戏改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">刺猬索尼克4</td>
+                        <td class="name">Sonic the Hedgehog 4</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">中文名: 哥斯拉×金刚：超新星 → 哥斯拉大战金刚：超新星之战; 别名: 哥斯拉大战金刚3：超新星之战 → 哥斯拉×金刚：超新星 | 哥斯; 类型: 动作 / 科幻 → 动作、科幻; meta_tags: [&#39;美国&#39;, &#39;科幻&#39;, &#39;动作&#39;, &#39;电影&#39;] → [&#39;美国&#39;, &#39;科幻&#39;, &#39;动作&#39;, &#39;电影&#39;, &#39;欧美&#39;,</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">哥斯拉大战金刚：超新星之战</td>
+                        <td class="name">Godzilla x Kong: Supernova</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Marcus Wilson; 导演: [新增] Farren Blackbur; 执行制片人: [新增] Steven Moffat、P; 编剧: [新增] Steven Moffat; 音乐: [新增] Murray Gold; ...还有2项变化; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士2011圣诞特别篇</td>
+                        <td class="name">Doctor Who: 2011 The Doctor, t...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [已删除]; 添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ツイステッド・シスターズ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;动作&#39;, &#39;欧美&#39; → [&#39;冒险&#39;, &#39;动作&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">阿索卡 第二季</td>
+                        <td class="name">Ahsoka Season 2</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: [新增] 塚本晋也; 副导演: [新增] 林啓史; 摄影: [新增] 塚本晋也、林啓史; 片长: [新增] 80分钟; 美术监督: [新增] 遠藤剛; ...还有2项变化; 平台: 1 → 6002; meta_tags: [&#39;剧情&#39;, &#39;动作&#39;, &#39;日本&#39;, &#39;电视剧&#39;] → [&#39;日本&#39;, &#39;动作&#39;, &#39;电影&#39;, &#39;剧情&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">斩、</td>
+                        <td class="name">斬、</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Paramount+ with; meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;欧美&#39;] → [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;美国&#39;]; 添加日期: 2021-11-14</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">黄蜂 第一季</td>
+                        <td class="name">Yellowjackets Season 1</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;历史&#39;, &#39;传记&#39;, &#39;剧情 → [&#39;传记&#39;, &#39;剧情&#39;, &#39;历史&#39;, &#39;小说改&#39;, &#39;欧美&#39;; 日期: 2025-06-18 → 2025-06-19</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">异轨姝途</td>
+                        <td class="name">Outrageous</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] Toby Haynes、Jer; 执行制片人: [新增] Steven Moffat; 编剧: [新增] Steven Moffat、S; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第六季</td>
+                        <td class="name">Doctor Who (series 6)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] Nick Hurran、Sau; 执行制片人: [新增] Steven Moffat; 编剧: [新增] Steven Moffat、C; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第七季</td>
+                        <td class="name">Doctor Who (series 7)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加日期: 2027-01-17</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Mr.MYSTERY?</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©こだまはつみ／小学館  ©フ; 制片人: [新增] フジテレビ、共同テレビ; 音乐: [新增] T字路s; 添加日期: 2027-01-07</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">この世は戦う価値がある</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">中文名: 她厌男，她是我女友 → 疯了！我女友是女性主义者; 别名: [新增] 她厌男，她是我女友 | 瘋了！; 编剧: [新增] 小林啓一; 链接: [新增] [Netflix|https:; meta_tags: [&#39;小说改&#39;, &#39;日本&#39;, &#39;电影&#39;] → [&#39;日本&#39;, &#39;小说改&#39;, &#39;电影&#39;]; 添加日期: 2026-12-03</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">疯了！我女友是女性主义者</td>
+                        <td class="name">僕の狂ったフェミ彼女</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: 余磁工作室 → 余磁工作室、九万哩（录制）; 放送星期: [新增] 星期五; 添加日期: 2026-12-25</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">祝祷月亮</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: 新增 [&#39;日本&#39;, &#39;电视剧&#39;, &#39;特摄&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ウルトラマンデルタ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: Marvel Enterpri → Marvel Enterpri</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">惩罚者</td>
+                        <td class="name">The Punisher</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©2027「不可抗力のI LO</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">不可抗力的I LOVE YOU</td>
+                        <td class="name">不可抗力の I LOVE YOU</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: 日耀日 → 日曜日; 音乐: [新增] Justin Frieden; 添加简介; 添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">獄中捜査～死者の最期を視る男～</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: Charles Palmer  → Charles Palmer ; 执行制片人: [新增] Russell T Davie; 编剧: Russell T. Davi → Russell T Davie; meta_tags: [&#39;冒险&#39;, &#39;剧情&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39; → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;剧情&#39;, &#39;欧美&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第三季</td>
+                        <td class="name">Doctor Who (series 3)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 星期日; 音乐: [新增] Jun Futamata; 添加日期: 2026-12-20</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">告解</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">副导演: [新增] 田渕大倫、上窪貴一、齊藤凜太朗</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">超宇宙刑事卡邦 无限</td>
+                        <td class="name">超宇宙刑事ギャバン インフィニティ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] James Hawes / E; 执行制片人: [新增] Russell T Davie; 编剧: [新增] Russell T Davie; meta_tags: [&#39;冒险&#39;, &#39;剧情&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39; → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;剧情&#39;, &#39;欧美&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第二季</td>
+                        <td class="name">Doctor Who (series 2)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: 原案: 宇野イサム → 原案 :  宇野イサム</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">颜</td>
+                        <td class="name">顔</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 和歌子酒 第10季; 放送星期: [新增] 星期三; meta_tags: 新增 [&#39;日本&#39;, &#39;电视剧&#39;, &#39;漫画改&#39;]; 添加日期: 2027-01-06</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">和歌子酒 第10季</td>
+                        <td class="name">ワカコ酒 Season10</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] The CW; 放送星期: [新增] 星期三; meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;剧情&#39;, &#39;欧美&#39; → [&#39;冒险&#39;, &#39;剧情&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">超人前传 第一季</td>
+                        <td class="name">Smallville Season 1</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加简介; 添加日期: 2027-01-11</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ラスト・サイレン―命をつなぐものたち―</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;欧美&#39;] → [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;美国&#39;]; 日期: 2026-11-25 → 2026-11-24</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">银翼杀手2099</td>
+                        <td class="name">Blade Runner 2099</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Phil Collinson; 导演: [新增] James Hawes; 执行制片人: [新增] Russell T Davie; 编剧: [新增] Russell T Davie; 音乐: [新增] Murray Gold; ...还有2项变化; meta_tags: [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士2005圣诞特别篇</td>
+                        <td class="name">Doctor Who: 2005 The Christmas...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;剧情&#39;, &#39;欧美&#39; → [&#39;剧情&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;美国&#39;; 添加日期: 2019-10-31</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">为了全人类</td>
+                        <td class="name">For All Mankind</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Bicentennial man → Bicentennial Man</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">机器管家</td>
+                        <td class="name">Bicentennial Man</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加简介; 添加日期: 2027-03-14</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">VOICE MONSTER</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">捍卫时空战士</td>
+                        <td class="name">No Escape</td>
+                        <td></td>
+                        <td></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showSection(name) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.getElementById(name).classList.add('active');
+            event.target.classList.add('active');
+        }
+        
+        function filterTable(type, keyword) {
+            const table = document.getElementById('table' + type.charAt(0).toUpperCase() + type.slice(1));
+            if (!table) return;
+            const rows = table.getElementsByTagName('tbody')[0].getElementsByTagName('tr');
+            const kw = keyword.toLowerCase();
+            for (let row of rows) {
+                let text = '';
+                for (let cell of row.cells) {
+                    text += cell.textContent.toLowerCase() + ' ';
+                }
+                row.style.display = text.includes(kw) ? '' : 'none';
+            }
+        }
+    </script>
+</body>
+</html>
