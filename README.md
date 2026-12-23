@@ -9,32 +9,32 @@
 [![Stars](https://img.shields.io/github/stars/awujiana/Bangumi-Archive-Excel?label=Stars&color=2da44e)](https://github.com/awujiana/Bangumi-Archive-Excel/stargazers)
 
 <!-- BADGE:manga -->
-[![manga records](https://img.shields.io/badge/manga%20records-430068-8250df.svg)](data/manga/manga.manifest.json)
-[![manga updated](https://img.shields.io/badge/manga%20updated-2026--12--15-8250df.svg)](data/manga/manga.manifest.json)
-[![manga size](https://img.shields.io/badge/manga%20size-128MB-8250df.svg)](data/manga/manga.manifest.json)
+[![manga records](https://img.shields.io/badge/manga%20records-431106-8250df.svg)](data/manga/manga.manifest.json)
+[![manga updated](https://img.shields.io/badge/manga%20updated-2026--12--22-8250df.svg)](data/manga/manga.manifest.json)
+[![manga size](https://img.shields.io/badge/manga%20size-129MB-8250df.svg)](data/manga/manga.manifest.json)
 <!-- /BADGE:manga -->
 
 <!-- BADGE:anime -->
-[![anime records](https://img.shields.io/badge/anime%20records-31656-1f6feb.svg)](data/anime/anime.manifest.json)
-[![anime updated](https://img.shields.io/badge/anime%20updated-2026--12--15-1f6feb.svg)](data/anime/anime.manifest.json)
+[![anime records](https://img.shields.io/badge/anime%20records-31699-1f6feb.svg)](data/anime/anime.manifest.json)
+[![anime updated](https://img.shields.io/badge/anime%20updated-2026--12--22-1f6feb.svg)](data/anime/anime.manifest.json)
 [![anime size](https://img.shields.io/badge/anime%20size-22MB-1f6feb.svg)](data/anime/anime.manifest.json)
 <!-- /BADGE:anime -->
 
 <!-- BADGE:music -->
-[![music records](https://img.shields.io/badge/music%20records-102274-bf8700.svg)](data/music/music.manifest.json)
-[![music updated](https://img.shields.io/badge/music%20updated-2026--12--15-bf8700.svg)](data/music/music.manifest.json)
+[![music records](https://img.shields.io/badge/music%20records-102414-bf8700.svg)](data/music/music.manifest.json)
+[![music updated](https://img.shields.io/badge/music%20updated-2026--12--22-bf8700.svg)](data/music/music.manifest.json)
 [![music size](https://img.shields.io/badge/music%20size-28MB-bf8700.svg)](data/music/music.manifest.json)
 <!-- /BADGE:music -->
 
 <!-- BADGE:game -->
-[![game records](https://img.shields.io/badge/game%20records-131338-d29922.svg)](data/game/game.manifest.json)
-[![game updated](https://img.shields.io/badge/game%20updated-2026--12--15-d29922.svg)](data/game/game.manifest.json)
+[![game records](https://img.shields.io/badge/game%20records-131663-d29922.svg)](data/game/game.manifest.json)
+[![game updated](https://img.shields.io/badge/game%20updated-2026--12--22-d29922.svg)](data/game/game.manifest.json)
 [![game size](https://img.shields.io/badge/game%20size-70MB-d29922.svg)](data/game/game.manifest.json)
 <!-- /BADGE:game -->
 
 <!-- BADGE:real -->
-[![real records](https://img.shields.io/badge/real%20records-27378-1a7f37.svg)](data/real/real.manifest.json)
-[![real updated](https://img.shields.io/badge/real%20updated-2026--12--15-1a7f37.svg)](data/real/real.manifest.json)
+[![real records](https://img.shields.io/badge/real%20records-27437-1a7f37.svg)](data/real/real.manifest.json)
+[![real updated](https://img.shields.io/badge/real%20updated-2026--12--22-1a7f37.svg)](data/real/real.manifest.json)
 [![real size](https://img.shields.io/badge/real%20size-17MB-1a7f37.svg)](data/real/real.manifest.json)
 <!-- /BADGE:real -->
 
@@ -190,11 +190,11 @@ Bangumi-Archive-Excel/
 
 BGM 插件通过 raw URL 读取的动画数据，**按字段类别切成 6 片**；每片仍是「**表头 + 值数组**」两段式 JSON Lines 格式，再经 gzip 压缩。
 
-- **大小**：约 17 MB（17,535,575 字节，解压后 52.06 MiB）
-- **记录数**：27378 条
+- **大小**：约 17 MB（17,591,131 字节，解压后 52.20 MiB）
+- **记录数**：27437 条
 - **编码**：UTF-8 无 BOM，LF 换行
 - **更新频率**：每周三（跟随 Bangumi 官方 dump 节奏）
-- **最近更新**：2026-12-15
+- **最近更新**：2026-12-22
 - **访问地址**：
   ```
   https://raw.githubusercontent.com/awujiana/Bangumi-Archive-Excel/main/data/anime/anime.manifest.json

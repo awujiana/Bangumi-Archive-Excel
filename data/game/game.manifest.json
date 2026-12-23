@@ -2,8 +2,8 @@
   "formatVersion": 1,
   "subjectType": 4,
   "typeLabel": "game",
-  "updatedAt": "2026-12-15",
-  "recordCount": 131338,
+  "updatedAt": "2026-12-22",
+  "recordCount": 131663,
   "shards": [
     {
       "name": "base",
@@ -17,8 +17,8 @@
         "meta_tags",
         "nsfw"
       ],
-      "bytes": 3987758,
-      "sha256": "909517a0bae4086acaa5815a5214611eff992b0538998e08986a39aea4fba7a5"
+      "bytes": 3999346,
+      "sha256": "21c08b68894c0dc134e33748302278256a1dc7588285056382a0340e8770554d"
     },
     {
       "name": "meta",
@@ -45,8 +45,8 @@
         "在线播放平台",
         "别名"
       ],
-      "bytes": 1582526,
-      "sha256": "ab2368e7a3a943dc27460d28d76bd0d4071a812abd5e4791a6f3d4c4aec9d2a8"
+      "bytes": 1589707,
+      "sha256": "566f9b6d23d5d86ed756a76652e32addda0b2c50ef233a5584219ec37da9a768"
     },
     {
       "name": "relations",
@@ -57,8 +57,8 @@
         "关联的动漫ID",
         "关联关系"
       ],
-      "bytes": 1132863,
-      "sha256": "5bcdf2e2fc530763880157b3f2de91dffaeb9e62031292d4580f1f9141c51290"
+      "bytes": 1135988,
+      "sha256": "43508e7a95a060d8769f6fbcd98c0f2961a052fa66dcea3a5a24773e3307526a"
     },
     {
       "name": "stats",
@@ -73,8 +73,8 @@
         "favorite",
         "tags"
       ],
-      "bytes": 2607327,
-      "sha256": "e7d4ba224783c384698c1d4517d5574c8f286241e5e41193c2915718c29f5165"
+      "bytes": 2615840,
+      "sha256": "bb7cb164fac412370b4585f5583874dcecef4bf10a14057dad9747265d189af7"
     },
     {
       "name": "summary",
@@ -83,8 +83,8 @@
         "sid",
         "summary"
       ],
-      "bytes": 53893005,
-      "sha256": "21d333bbf5f1c9eea765c910579bb08e3dc8a8c7b511a3f82aff98a19c96e5ae"
+      "bytes": 54028670,
+      "sha256": "70265e386b638ebd7f9a5c0feba0bc2bf904fb05af7a227630b6949efd266146"
     },
     {
       "name": "infobox",
@@ -93,8 +93,8 @@
         "sid",
         "infobox"
       ],
-      "bytes": 10036338,
-      "sha256": "da55e67e7713ad0769c57c2a0c387b040fc6b92e323eabe4b74e692949c187bc"
+      "bytes": 10068119,
+      "sha256": "b0c1aca15ea5a16083a6e8d01770d1a5e8c8565e823beb88cc319cefb6dc7c9f"
     }
   ]
 }

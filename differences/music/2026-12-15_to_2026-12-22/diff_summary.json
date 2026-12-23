@@ -1,0 +1,36 @@
+{
+  "comparison_date": "2026-12-23 10:55:39",
+  "comparison_period": "26年12月22日对比26年12月15日",
+  "old_date": "26年12月15日",
+  "new_date": "26年12月22日",
+  "file_results": {
+    "type4_subject": {
+      "old_count": 131338,
+      "new_count": 131663,
+      "added_count": 328,
+      "deleted_count": 3,
+      "modified_count": 16225,
+      "net_change": 325
+    },
+    "type4_subject-relations": {
+      "old_count": 99028,
+      "new_count": 99260,
+      "added_count": 238,
+      "deleted_count": 6,
+      "modified_count": 35,
+      "net_change": 232
+    },
+    "type4_episode": {
+      "old_count": 4,
+      "new_count": 4,
+      "added_count": 0,
+      "deleted_count": 0,
+      "modified_count": 0,
+      "net_change": 0
+    }
+  },
+  "total_added": 566,
+  "total_deleted": 9,
+  "total_modified": 16260,
+  "net_change": 557
+}
