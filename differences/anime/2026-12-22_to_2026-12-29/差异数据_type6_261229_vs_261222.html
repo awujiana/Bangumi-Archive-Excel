@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>差异对比报告 - 26年12月29日对比26年12月22日</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; }
+        .header h1 { font-size: 24px; margin-bottom: 10px; }
+        .stats { display: flex; gap: 20px; margin-top: 15px; }
+        .stat-item { background: rgba(255,255,255,0.2); padding: 15px 25px; border-radius: 8px; text-align: center; }
+        .stat-item .number { font-size: 28px; font-weight: bold; }
+        .stat-item .label { font-size: 14px; opacity: 0.9; }
+        .added-stat { background: #d4edda !important; color: #155724; }
+        .deleted-stat { background: #f8d7da !important; color: #721c24; }
+        .modified-stat { background: #fff3cd !important; color: #856404; }
+        
+        .tabs { display: flex; gap: 5px; margin-bottom: 20px; }
+        .tab { padding: 12px 24px; background: #e9ecef; border: none; border-radius: 8px 8px 0 0; cursor: pointer; font-size: 14px; transition: all 0.3s; }
+        .tab:hover { background: #dee2e6; }
+        .tab.active { background: white; color: #667eea; font-weight: bold; }
+        
+        .section { background: white; border-radius: 0 0 10px 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: none; }
+        .section.active { display: block; }
+        
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th { background: #f8f9fa; padding: 12px 10px; text-align: left; border-bottom: 2px solid #dee2e6; position: sticky; top: 0; white-space: nowrap; }
+        td { padding: 10px; border-bottom: 1px solid #eee; vertical-align: top; }
+        tr:hover { background: #f8f9fa; }
+        
+        .id-col { color: #667eea; font-weight: bold; width: 80px; }
+        .name-cn { font-weight: bold; color: #333; max-width: 200px; }
+        .name { color: #666; max-width: 200px; }
+        .summary { background: #fff3cd; padding: 8px; border-radius: 4px; font-size: 12px; color: #856404; }
+        .url-link { color: #667eea; text-decoration: none; }
+        .url-link:hover { text-decoration: underline; }
+        
+        .empty { text-align: center; padding: 40px; color: #999; }
+        
+        .filter-bar { margin-bottom: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px; }
+        .filter-bar input { padding: 8px 15px; border: 1px solid #ddd; border-radius: 5px; width: 300px; }
+        .filter-bar select { padding: 8px 15px; border: 1px solid #ddd; border-radius: 5px; }
+        
+        .back-link { display: inline-block; margin-bottom: 15px; color: #667eea; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="差异对比报告.html" class="back-link">📊 返回汇总报告</a>
+        
+        <div class="header">
+            <h1>📋 详细差异数据报告</h1>
+            <p>26年12月29日对比26年12月22日</p>
+            <div class="stats">
+                <div class="stat-item added-stat">
+                    <div class="number">47</div>
+                    <div class="label">新增</div>
+                </div>
+                <div class="stat-item deleted-stat">
+                    <div class="number">0</div>
+                    <div class="label">删除</div>
+                </div>
+                <div class="stat-item modified-stat">
+                    <div class="number">84</div>
+                    <div class="label">修改</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="tabs">
+            <button class="tab active" onclick="showSection('added')">📥 新增 (47)</button>
+            <button class="tab" onclick="showSection('deleted')">📤 删除 (0)</button>
+            <button class="tab" onclick="showSection('modified')">✏️ 修改 (84)</button>
+        </div>
+        
+        <div id="added" class="section active">
+            <div class="filter-bar">
+                <input type="text" id="searchAdded" placeholder="搜索名称或ID..." onkeyup="filterTable('added', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableAdded">
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>话数</th>
+                        <th>动画制作</th>
+                        <th>类型</th>
+                        <th>platform</th>
+                        <th>URL</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Painkiller Jane</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">出神入化的恋爱2</td>
+                        <td class="name">신들린 연애</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Painkiller Jane</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Wonder Woman Season 3</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">囚于永夜 泰语有声剧 第一季</td>
+                        <td class="name">ขังรักในกรงรัตติกาล</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">大鲁艺</td>
+                        <td class="name">大鲁艺</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">蒸发太平洋</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">我的女儿</td>
+                        <td class="name">娘と私</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">106期生！ようこそ！はすのそラジオ！</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">使坏</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">囚于永夜 有声剧</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Shinobi·忍忍·All忍者 就此参见！世界忍者大战</td>
+                        <td class="name">シノビ・ニンニン・オール忍ジャー いざ見参！世界忍者大戦</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">森林之王</td>
+                        <td class="name">The Jungle Book</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一支叫西班牙的球队：世界冠军</td>
+                        <td class="name">Un equipo llamado España: camp...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">乞爱者</td>
+                        <td class="name">愛を乞うひと</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">驱魔人：殉道者</td>
+                        <td class="name">The Exorcist: Martyrs</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">TV君超战斗DVD 假面骑士麦斯 爆诞！火焰鲑鱼架构！！请享...</td>
+                        <td class="name">てれびくん超バトルDVD 仮面ライダーマイス  爆誕！ファイ...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">罗摩衍那：传奇崛起</td>
+                        <td class="name">रामायणम्</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">暗战</td>
+                        <td class="name">暗战</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">假面骑士麦斯 幕后假面骑士</td>
+                        <td class="name">仮面ライダーマイス ウラ仮面ライダー</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">明日的风</td>
+                        <td class="name">あしたの風</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">朗读剧 魔法少女育成计划 paradoxical plot/...</td>
+                        <td class="name">朗読劇「魔法少女育成計画 paradoxical plot/...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Wonder Woman</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">舞台「少女乐队的呐喊」</td>
+                        <td class="name">舞台「ガールズバンドクライ」</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">写乐</td>
+                        <td class="name">写楽</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">深夜食堂7</td>
+                        <td class="name">深夜食堂7</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">心动的配对</td>
+                        <td class="name">하트페어링</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">拂晓</td>
+                        <td class="name">あかつき</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">なるみや Live Tour 2026 【夢見行脚】</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">暗渡长明</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">欢乐满人间2</td>
+                        <td class="name">Mary Poppins Returns</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">天机试炼场</td>
+                        <td class="name">운명전쟁49</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">议员保佑</td>
+                        <td class="name">의원님이 보우하사</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">雁南飞</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">小潭山没有天文台 有声剧</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">朗读剧 魔法少女育成计划 双影</td>
+                        <td class="name">朗読劇「魔法少女育成計画double shadow」</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">雑用付与術師が最強のラジオに気付くまで</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">咒术回战 咒术talk 三期</td>
+                        <td class="name">呪術廻戦 じゅじゅとーく サンキ</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">天国情书</td>
+                        <td class="name">愛する</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">Wonder Woman Season 2</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">CLAN QUEEN ONEMAN LIVE 2026「Se...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">星降る晩餐会</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">南方海啸 有声剧</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">日向坂46「第8届日向坂生日祭」</td>
+                        <td class="name">日向坂46「8回目のひな誕祭」</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">The New Original Wonder Woman</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">劇場版30弾公開＆30周年記念『名探偵コナンスペシャルコンサ...</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+<tr>
+                        <td class="id-col"></td>
+                        <td class="name-cn">TOGENASHI TOGEARI 专场演唱会 凛音の耀</td>
+                        <td class="name">トゲナシトゲアリ ONE-MAN LIVE “凛音の耀”</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><a href="https://bgm.tv/subject/" target="_blank" class="url-link">打开</a></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+        <div id="deleted" class="section">
+            <div class="filter-bar">
+                <input type="text" id="searchDeleted" placeholder="搜索名称或ID..." onkeyup="filterTable('deleted', this.value)">
+            </div>
+            <div class="table-container">
+<div class="empty">暂无删除数据</div>
+
+            </div>
+        </div>
+        <div id="modified" class="section">
+            <div class="filter-bar">
+                <input type="text" id="searchModified" placeholder="搜索修改总结或名称..." onkeyup="filterTable('modified', this.value)">
+            </div>
+            <div class="table-container">
+<table id="tableModified">
+                <thead>
+                    <tr>
+                        <th>修改总结</th>
+                        <th>id</th>
+                        <th>name_cn</th>
+                        <th>name</th>
+                        <th>放送开始</th>
+                        <th>类型</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr>
+                        <td><div class="summary">添加日期: 2027-01-15</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">金斯敦市长 第五季</td>
+                        <td class="name">Mayor of Kingstown Season 5</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 星期二; 类型: [新增] 历史 / 科幻; meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;小说改&#39;, &#39;剧情 → [&#39;剧情&#39;, &#39;小说改&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;美国</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">血缘</td>
+                        <td class="name">Kindred</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;美国&#39;, &#39;科幻&#39;, &#39;小说改&#39;] → [&#39;小说改&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;美国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神经漫游者</td>
+                        <td class="name">Neuromancer</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 爱哭鬼的奇迹</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">爱哭鬼的奇迹</td>
+                        <td class="name">泣き虫しょったんの奇跡</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">链接: [猫耳|https://www → [猫耳|https://www; meta_tags: [&#39;小说改&#39;, &#39;中国&#39;, &#39;广播剧&#39;] → [&#39;小说改&#39;, &#39;BL&#39;, &#39;中国&#39;, &#39;广播剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">双面恶人</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] 崔相基、厨子健介、古賀俊輔、小; 执行制片人: [新增] 定井勇二、後藤哲; 类型: [新增] 剧情; meta_tags: [&#39;日本&#39;, &#39;电影&#39;, &#39;漫画改&#39;] → [&#39;日本&#39;, &#39;电影&#39;, &#39;剧情&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">旅途中的日子</td>
+                        <td class="name">旅と日々</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©BB編集室・水曲純・本多モコ; 主题歌演出: [新增] T.N.T; 导演: [新增] 二宮崇、苗代祐史; 简介更新 (79→381字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">やっとお前が地獄に行くとこ見れるね</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;剧情&#39;, &#39;欧美&#39; → [&#39;冒险&#39;, &#39;剧情&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第二季</td>
+                        <td class="name">Doctor Who (series 2)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: カズオ・イシグロ → カズオ・イシグロ（Kazuo </div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">远山淡影</td>
+                        <td class="name">遠い山なみの光</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] キティ・フィルム; 剪辑: [新增] 鈴木晄; 副导演: [新增] 相米慎二、高橋芳朗、矢野広成、; 原作: [新增] Leonard Schrade; 录音: [新增] 紅谷愃一; 执行制片人: [新增] 伊地智啓; 摄影: [新增] 鈴木達夫; 片长: [新增] 147分钟; 美术监督: [新增] 横尾嘉良; 音乐: 井上尭之、星勝 → 井上尭之、星勝（編曲）; ...还有...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">盗日者</td>
+                        <td class="name">太陽を盗んだ男</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] Vaundy; 导演: 坪井敏雄 → 坪井敏雄、泉正英、福田亮介、三; 编剧: 一戸慶乃 → 一戸慶乃、澤田航太; 添加简介; 添加日期: 2027-01-22</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">台風の目</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 我们生活在南京; 原作: [新增] 天瑞说符; 在线播放平台: [新增] 优酷; 导演: [新增] 李蔚然; 简介更新 (126→139字符); meta_tags: [&#39;中国&#39;, &#39;华语&#39;, &#39;电视剧&#39;, &#39;科幻&#39;] → [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;小说改&#39;, &#39;中国&#39;, &#39;灾难; 添加日期: 2026-12-31</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">我们生活在南京</td>
+                        <td class="name">我们生活在南京</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Company～逆转的天鹅湖～</td>
+                        <td class="name">カンパニー～逆転のスワン～</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: カズオ・イシグロ『浮世の画家』 → カズオ・イシグロ（Kazuo </div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">浮世画家</td>
+                        <td class="name">浮世の画家</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: 小室直子 / 細川恵里 / 戸 → 小室直子、細川恵里、戸倉亮爾; 放送星期: 2014-06-26 → 星期四; 添加日期: 2014-06-26</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">水手服和宇宙人</td>
+                        <td class="name">セーラー服と宇宙人 ～地球に残った最後の11人</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [已删除]; meta_tags: [&#39;历史&#39;, &#39;日本&#39;, &#39;电视剧&#39;] → [&#39;日本&#39;, &#39;电视剧&#39;, &#39;历史&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">一击</td>
+                        <td class="name">いちげき</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Walt Disney Pro; 导演: Robert Stevenso → Robert Stevenso; meta_tags: [&#39;喜剧&#39;, &#39;家庭&#39;, &#39;欧美&#39;, &#39;歌舞&#39;, &#39;电影&#39;, → [&#39;美国&#39;, &#39;喜剧&#39;, &#39;小说改&#39;, &#39;家庭&#39;, &#39;电影&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">欢乐满人间</td>
+                        <td class="name">Mary Poppins</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 你最想做的事; 在线播放平台: [新增] FOD; 简介更新 (251→398字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">你最想做的事</td>
+                        <td class="name">君がいちばんしたいこと</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] Warner Bros. Di; 制片人: [新增] Warner Bros. En; 制片国家: 英国/美国 → 英国、美国; 原作: [新增] Rudyard Kipling; 导演: [新增] Andy Serkis; 类型: [新增] 剧情、冒险; 编剧: [新增] Callie Kloves; 音乐: [新增] Nitin Sawhney; ...还有5项变化; m...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">森林之子毛克利</td>
+                        <td class="name">Mowgli: Legend of the Jungle</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 新鐵金剛智破皇家賭場（港） | → 新鐵金剛智破皇家賭場(香港) </div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">007：大战皇家赌场</td>
+                        <td class="name">Casino Royale</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">中文名: 假面骑士Shinobi 最终忍POW！！ → 假面骑士Shinobi 最终忍POW！！！; 主题歌演出: [新增] 多和田任益; 剪辑: [新增] 古山和輝; 副导演: [新增] 竹内祐一; 录音: [新增] 高島良太; 摄影: [新增] 百瀬修司; 监制: [新增] 小野寺章; 美术监督: [新增] ホ・ジニ; 音乐: [新增] 桜men、山下康介; ...还有5项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">假面骑士Shinobi 最终忍POW！！！</td>
+                        <td class="name">仮面ライダーシノビ 最終忍POW！！！</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] 今井美樹「足跡」; meta_tags: [&#39;日本&#39;, &#39;犯罪&#39;, &#39;电视剧&#39;] → [&#39;犯罪&#39;, &#39;日本&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">信濃のコロンボ事件ファイル16　願望の連環</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;喜剧&#39;, &#39;中国&#39;, &#39;古装&#39;] → [&#39;中国&#39;, &#39;古装&#39;, &#39;喜剧&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">壮士出征</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] Mrs. GREEN APPL; 制片人: 葛西勇也、松田恭典、NHK → NHK; 导演: 佐々木善春、橋本万葉、新田真三 → 佐々木善春、橋本万葉、新田真三; 美术监督: [新增] 川名隆、上田規子、小味山潤、原; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">风，带有香气</td>
+                        <td class="name">風、薫る</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">编剧: Arthur Hopcraft → Arthur Hopcraft; meta_tags: [&#39;电视剧&#39;, &#39;英国&#39;, &#39;欧美&#39;] → [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;英国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">锅匠 裁缝 士兵 间谍</td>
+                        <td class="name">Tinker, Tailor, Soldier, Spy</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: キノフィルムズ → 「てっぺんの向こうにあなたがい; 执行制片人: [新增] 木下直哉、武部由実子; meta_tags: [&#39;剧情&#39;, &#39;原创&#39;, &#39;日本&#39;, &#39;电影&#39;] → [&#39;日本&#39;, &#39;小说改&#39;, &#39;电影&#39;, &#39;剧情&#39;, &#39;原创&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">你在山顶的那一边</td>
+                        <td class="name">てっぺんの向こうにあなたがいる</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 谜底里的谜题</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">谜底里的谜题</td>
+                        <td class="name">君のクイズ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 真崎かや、山下和美; 官方网站: [新增] https://www.fuj; 导演: [新增] 小林義則、河毛俊作、星護、植田; 放送星期: [新增] 星期四; 编剧: [新增] 武井彩、旺季志ずか、高山直也、; ...还有2项变化; 添加日期: 2002-10-03</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">世界奇妙物语 02秋之特别篇</td>
+                        <td class="name">世にも奇妙な物語 &#39;02秋の特別編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: 激情 Passion → Passion; meta_tags: [&#39;日本&#39;, &#39;爱情&#39;, &#39;电影&#39;, &#39;剧情&#39;, &#39;原创&#39;] → [&#39;剧情&#39;, &#39;原创&#39;, &#39;日本&#39;, &#39;爱情&#39;, &#39;电影&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">激情</td>
+                        <td class="name">Passion</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] 結城崇史、佐藤仁、田邉亮哉、恩; 剪辑: [新增] 佐藤秀城; 副导演: [新增] 亀井優成、小河久史、押田友太、; 摄影: [新增] 武田篤史、谷康生、関照男; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">花朵盛开</td>
+                        <td class="name">ブラッサム</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: 咎由自取 → 咎由自取 | NewBorn; 制片人: [新增] 白潇予（总制片）、李蒙蒙、一灰; 导演: 张哲洙 → 张哲洙（总导演）、景灼; 放送星期: [新增] 星期六→星期五; 编剧: [新增] 空格; 链接: [微博|https://wei → [微博|https://wei; ...还有3项变化; 添加简介</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">新生</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">企画: [已删除]; 制片人: 池田宏之（EP）、高橋信一（E → ワーナー ブラザース ジャパン</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">核灾日月</td>
+                        <td class="name">THE DAYS</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: セカンドラブ → セカンド・ラブ; 中文名: 第二次恋爱 → 第二之爱; 制片人: [新增] 幻燈社、東映; 制片国家: [新增] 日本; 副导演: [新增] 栗原剛志; 导演: [新增] 東陽一; 录音: [新增] 久保田幸雄; 摄影: [新增] 川上皓市; 片长: [新增] 103分钟; 编剧: [新增] 田中晶子、東陽一; 美术监督: [新增] 綾部郁郎; 语言: [新增] 日语;...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">第二之爱</td>
+                        <td class="name">セカンド・ラブ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;综艺&#39;, &#39;中国&#39;] → [&#39;中国&#39;, &#39;综艺&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">四大名助</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: vα-liv 3rdLIVE＆MEETING → PROJECT IM@S vα-liv 3rdLIVE &amp; MEETING QONNECT AS ONE; 添加日期: 2027-01-30</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">PROJECT IM@S vα-liv 3rdLIVE &amp; ...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">中文名: （情歌） → 未完的情歌; 主题歌演出: [新增] Omoinotake「Grav; 别名: [新增] （情歌）; 制片人: [新增] 遠藤徹哉、中村浩子；『(LOV; 导演: チャンプ・ウィーラチット・トン → วีรชิต ทองจิลา; 类型: 爱情 / 同性 → 爱情、音乐、同性; 编剧: チャンプ・ウィーラチット・トン → 吉野主、阿久根知昭; ...还有3项变化; meta...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">未完的情歌</td>
+                        <td class="name">（LOVE SONG）</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">链接: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">克拉拉与太阳</td>
+                        <td class="name">Klara and the Sun</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">内容更新</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">美国法医档案 第四季</td>
+                        <td class="name">Forensic Files Season 4</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">别名: [新增] One-of-a-Kind R; 制片国家: [新增] 韩国; 原作: 두부 → 두부 웹툰 〈유일무이 로맨스; 在线播放平台: TVING → TVING、Viu、Abema; 导演: 김진영 → 김진영(金镇英); 放送星期: [新增] 星期一; 类型: [新增] 爱情、喜剧、剧情; 编剧: 전현미 → 전현미(全贤美); 语言: [新增] 韩语; 音乐: [新增] 김종천...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">独一无二的浪漫</td>
+                        <td class="name">유일무이 로맨스</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">平台: 6001 → 1; 添加日期: 2027-01-08</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">結婚しましょう、恋する前に</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] 宮本浩次「I AM HERO」; 制片人: [新增] 臼井裕詞、高島祐一郎、山田邦雄; 原作: 呉勝浩「爆弾」 → 呉勝浩「爆弾」（講談社文庫）; 编剧: [新增] 八津弘幸、山浦雅大; 音乐: [新增] Yaffle; ...还有2项变化; meta_tags: [&#39;小说改&#39;, &#39;悬疑&#39;, &#39;日本&#39;, &#39;犯罪&#39;, &#39;电影&#39; → [&#39;犯罪&#39;, &#39;悬疑&#39;, &#39;日本&#39;, &#39;小说...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">爆弹</td>
+                        <td class="name">爆弾</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: アンメット ある脳外科医の日記 続編 → アンメット ある脳外科医の日記 シーズン2; 添加中文名: Unmet 某脑外科医的日记 第二季; 别名: [已删除]; 放送星期: 星期一 → 月曜日</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">Unmet 某脑外科医的日记 第二季</td>
+                        <td class="name">アンメット ある脳外科医の日記 シーズン2</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;, &#39;加拿大 → [&#39;加拿大&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士 第一季</td>
+                        <td class="name">Doctor Who (series 1)</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 榊林銘、寺田浩晃; 官方网站: https://www.fuj → https://www.fuj; 导演: [新增] 城宝秀則、植田泰史; 编剧: [新增] 荒木哉仁、安江渡、相馬光; ...还有1项变化</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">世界奇妙物语 2021 夏季特别篇</td>
+                        <td class="name">世にも奇妙な物語 &#39;21夏の特別編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;中国&#39;, &#39;古装&#39;] → [&#39;中国&#39;, &#39;古装&#39;, &#39;小说改&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">兰陵王</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;, &#39;欧美&#39;] → [&#39;欧美&#39;, &#39;电视剧&#39;, &#39;科幻&#39;, &#39;英国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">神秘博士2006圣诞特别篇</td>
+                        <td class="name">Doctor Who: 2006 The Runaway B...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] RADWIMPS「娑婆堕罵 -</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">政界怪盗</td>
+                        <td class="name">ポリティカルパン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] 飯島愛翔、金光大輔; 编剧: [新增] 麻生智羲</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ULTRAMAN×GRIDMAN スペシャルナイト『夢のヒー...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;喜剧&#39;, &#39;电影&#39;, &#39;中国&#39;, &#39;原创&#39;] → [&#39;中国&#39;, &#39;原创&#39;, &#39;喜剧&#39;, &#39;电影&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">美人鱼</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] Hulu; 导演: [新增] Taika Waititi; 编剧: [新增] Charles Yu / Ev; meta_tags: [&#39;剧情&#39;, &#39;犯罪&#39;, &#39;电视剧&#39;, &#39;美国&#39;] → [&#39;犯罪&#39;, &#39;电视剧&#39;, &#39;美国&#39;, &#39;剧情&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">内景唐人街</td>
+                        <td class="name">Interior Chinatown</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">人物设定: [已删除]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">朗读剧 白雪育成计划</td>
+                        <td class="name">朗読劇 スノーホワイト育成計画</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 明日乐园; 别名: [新增] 末日乐园(原作名); 制片国家: [新增] 中国大陆; 原作: [新增] 须尾俱全; 在线播放平台: [新增] 腾讯视频; 语言: [新增] 汉语普通话; ...还有2项变化; 添加简介; meta_tags: [&#39;电视剧&#39;, &#39;中国&#39;] → [&#39;悬疑&#39;, &#39;电视剧&#39;, &#39;奇幻&#39;, &#39;小说改&#39;, &#39;中国; 添加日期: 2026-12-24</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">明日乐园</td>
+                        <td class="name">明日乐园</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">协力: [新增] 電通∞プロジェクトチーム; 原作: [新增] 藤川よつ葉、あづま笙子（作画）; 官方网站: [新增] https://www.tv-; 放送星期: [新增] 星期一; ...还有1项变化; meta_tags: 新增 [&#39;日本&#39;, &#39;电视剧&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">今日もカレーですか？</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: The  Grudge → The Grudge</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">新咒怨</td>
+                        <td class="name">The Grudge</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: [新增] Fuzzy Door Prod; 导演: [新增] Mark Cendrowski; 编剧: [新增] Alec Sulkin、Wel; 音乐: [新增] Bill Ryan、Brend; ...还有1项变化; meta_tags: [&#39;喜剧&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;美国&#39;] → [&#39;电视剧&#39;, &#39;美国&#39;, &#39;喜剧&#39;, &#39;欧美&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">老爸和老爸</td>
+                        <td class="name">Dads</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">副导演: [新增] 甲斐聖太郎; 协力: [新增] 特別協力 - 高知県、高知市、; 放送开始: [已删除]; 放送星期: [已删除]; 链接: [新增] [X|https://x.co; ...还有2项变化; meta_tags: [&#39;剧情&#39;, &#39;日本&#39;, &#39;电影&#39;] → [&#39;日本&#39;, &#39;电影&#39;, &#39;剧情&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">听说桐岛要退部</td>
+                        <td class="name">桐島、部活やめるってよ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">Copyright: [新增] ©手塚マキと歌舞伎町ホスト80; 主题歌演出: [新增] ナナジュウハチ</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">ホスト万葉集</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: 映画「愚か者の身分」製作委員会 → 映画「愚か者の身分」製作委員会; 原作: 西尾潤 → 西尾潤『愚か者の身分』（徳間文</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">愚者的身份</td>
+                        <td class="name">愚か者の身分</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] THE YELLOW MONK; 原作: [新增] 中村淳彦; 导演: [新增] 青木達也、遠藤光貴; 放送星期: [新增] 星期五; 编剧: [新增] 高羽彩; 音乐: [新增] 田渕夏海; ...还有3项变化; 添加日期: 2023-11-17</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">東京貧困女子。-貧困なんて他人事だと思ってた-</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原案: [新增] 永森裕二; 官方网站: [新增] https://www.tv-; 执行制片人: [新增] 内山聖子; 编剧: [新增] 土橋章宏、北村一輝、藤井香織、; ...还有1项变化; meta_tags: 新增 [&#39;日本&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">猫侍 -ビギニング-</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: [新增] 草上仁、泉昌之、山内健司(山内; 官方网站: [新增] https://www.fuj; 导演: [新增] 李闘士男、松田秀知、星護、鈴木; 放送星期: [新增] 星期三; 编剧: [新增] 鈴木勝秀、勝栄、中村樹基、星護; ...还有2项变化; 添加日期: 2002-03-27</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">世界奇妙物语 02春之特别篇</td>
+                        <td class="name">世にも奇妙な物語 &#39;02春の特別編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: Mr. Mercedes → Mr. Mercedes Season 1; 中文名: 梅赛德斯先生 → 梅赛德斯先生 第一季; meta_tags: [&#39;惊悚&#39;, &#39;欧美&#39;, &#39;电视剧&#39;, &#39;美国&#39;] → [&#39;电视剧&#39;, &#39;美国&#39;, &#39;欧美&#39;, &#39;惊悚&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">梅赛德斯先生 第一季</td>
+                        <td class="name">Mr. Mercedes Season 1</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: The Voice of China Season 1 → 中国好声音 第一季; 中文名: 中国好声音 第1季 → 中国好声音 第一季; 别名: 先声夺人 中国版 → The Voice of Ch; meta_tags: [&#39;中国&#39;, &#39;综艺&#39;] → [&#39;综艺&#39;, &#39;中国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">中国好声音 第一季</td>
+                        <td class="name">中国好声音 第一季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;日本&#39;, &#39;电视剧&#39;, &#39;战争&#39;, &#39;剧情&#39;] → [&#39;剧情&#39;, &#39;战争&#39;, &#39;日本&#39;, &#39;电视剧&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">萤火虫之墓</td>
+                        <td class="name">火垂るの墓 ―ほたるのはか―</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: The Voice of China Season Ⅱ → 中国好声音 第二季; 别名: 好声音2 → The Voice of Ch</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">中国好声音 第二季</td>
+                        <td class="name">中国好声音 第二季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">官方网站: [新增] https://www.nhk; 导演: 西村武五郎 → 西村武五郎、末永創、川上剛、田; 放送星期: [新增] 日曜日; 音乐: [新增] 大間々昂; ...还有1项变化; 简介更新 (147→228字符); 添加日期: 2027-01-10</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">逆贼的幕臣</td>
+                        <td class="name">逆賊の幕臣</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">meta_tags: [&#39;电视剧&#39;, &#39;小说改&#39;, &#39;武侠&#39;, &#39;中国&#39;, &#39;古装 → [&#39;中国&#39;, &#39;古装&#39;, &#39;小说改&#39;, &#39;武侠&#39;, &#39;电视剧</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">大人物</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">链接: [新增] [YouTube|https:</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">「スイートプリキュア♪」響け、みんなのハーモニー 15thワ...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: [新增] 根本英夫; 副导演: [新增] 都成潔; 原作: [新增] 川内康範; 导演: [新增] 船床定男; 录音: [新增] 山元三彌; 摄影: [新增] 宮西良太郎、大木篤夫（撮影助手; 编剧: [新增] 川内康範; 美术监督: [新增] 小林晋、今保太郎（美術助手）; 音乐: [新增] 小川寛興; ...还有6项变化; meta_tags: [&#39;日本&#39;, &#39;特摄&#39;, &#39;电视剧&#39;] ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">月光假面</td>
+                        <td class="name">月光仮面</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] クリープハイプ「だからなんだっ; 制片人: [新增] 藤本款、和田佳恵、津嶋敬介、大; 原作: 金原ひとみ → 金原ひとみ『ミーツ・ザ・ワール; 类型: [新增] 剧情; 编剧: [新增] 國吉咲貴、松居大悟; 音乐: [新增] クリープハイプ; ...还有3项变化; meta_tags: [&#39;剧情&#39;, &#39;小说改&#39;, &#39;日本&#39;, &#39;电影&#39;] → [&#39;日本&#39;, &#39;小说改&#39;, ...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">遇见世界</td>
+                        <td class="name">ミーツ・ザ・ワールド</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">放送星期: [新增] 星期六</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">あきない世傳 金と銀 完結編</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: The Voice of China 4 → 中国好声音 第四季; 别名: [新增] The Voice of Ch; meta_tags: [&#39;中国&#39;, &#39;综艺&#39;] → [&#39;综艺&#39;, &#39;中国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">中国好声音 第四季</td>
+                        <td class="name">中国好声音 第四季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">编剧: 小泉尧史 / 司馬遼太郎 → 小泉尧史; meta_tags: [&#39;历史&#39;, &#39;战争&#39;, &#39;日本&#39;, &#39;电视剧&#39;] → [&#39;日本&#39;, &#39;电视剧&#39;, &#39;小说改&#39;, &#39;战争&#39;, &#39;历史</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">峠 最后的武士</td>
+                        <td class="name">峠 最後のサムライ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">原作: J. R. R. Tolkie → J.R.R. Tolkien</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">魔戒：猎捕咕噜</td>
+                        <td class="name">The Lord of the Rings: The Hun...</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">3DCG: [新增] Moving Picture ; 别名: 魔幻森林（港） | 與森林共舞 → 魔幻森林(香港) | 與森林共; 制片人: Fairview Entert → Fairview Entert; meta_tags: [&#39;冒险&#39;, &#39;奇幻&#39;, &#39;欧美&#39;, &#39;电影&#39;, &#39;美国&#39;] → [&#39;美国&#39;, &#39;奇幻&#39;, &#39;小说改&#39;, &#39;电影&#39;, &#39;欧美&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">奇幻森林</td>
+                        <td class="name">The Jungle Book</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] timelesz; 摄影: [新增] 石井浩一、内山竣馬；摄影助手：; 音乐: サキタハヂメ → サキタハヂメ；音乐协力：鈴木優</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">うたおや</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">日文名: The Voice of China Season 3 → 中国好声音 第三季; 别名: 先声夺人 中国版 → The Voice of Ch; meta_tags: [&#39;中国&#39;, &#39;综艺&#39;] → [&#39;综艺&#39;, &#39;中国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">中国好声音 第三季</td>
+                        <td class="name">中国好声音 第三季</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">剪辑: 岡田久美 → 岡田久美、岡田久美; 副导演: [新增] 甲斐聖太郎、松尾崇、今井美奈子; 导演: 吉田大八、甲斐聖太郎（助監督） → 吉田大八; 摄影: [新增] 近藤龍人; 美术监督: [新增] 富田麻友美; ...还有2项变化; meta_tags: [&#39;日本&#39;, &#39;电影&#39;] → [&#39;日本&#39;, &#39;电影&#39;, &#39;漫画改&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">常开野蔷薇</td>
+                        <td class="name">パーマネント野ばら</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">在线播放平台: [新增] VICE TV (US); 放送星期: [新增] 星期三; 语言: [新增] 英语; meta_tags: [&#39;美国&#39;, &#39;纪录片&#39;, &#39;加拿大&#39;] → [&#39;加拿大&#39;, &#39;纪录片&#39;, &#39;美国&#39;]</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">擂台的黑暗面</td>
+                        <td class="name">Dark Side of the Ring</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">导演: [新增] 吉田照幸、松木健祐、尾崎達哉; 简介更新 (593→207字符)</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn"></td>
+                        <td class="name">巡るスワン</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] 河口恭吾; 别名: [新增] 天使的赠礼 | 天使之享; 导演: [新增] 佐藤峰世、福井充広、佐々木善春; 放送星期: 2010-07-06 → 星期二; 编剧: [新增] 吉田紀子; 音乐: [新增] 和田貴史; ...还有3项变化; 简介更新 (294→198字符); 添加日期: 2010-07-06</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">天使的份儿</td>
+                        <td class="name">天使のわけまえ</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">添加中文名: 黄金神威 桦太追踪篇</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">黄金神威 桦太追踪篇</td>
+                        <td class="name">ゴールデンカムイ ―樺太追跡編―</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">主题歌演出: [新增] Saucy Dog「奇跡を待っ; 制片人: アスミック・エース → 牟田口新一郎、遠藤徹哉、奥村景; 原作: 斜線堂有紀「恋に至る病」 → 斜線堂有紀『恋に至る病』（メデ; 执行制片人: [新增] 豊島雅郎; 类型: [新增] 剧情、爱情、犯罪; ...还有2项变化; meta_tags: [&#39;剧情&#39;, &#39;小说改&#39;, &#39;日本&#39;, &#39;爱情&#39;, &#39;电影&#39; → [&#39;犯罪&#39;, &#39;日...</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">恋入膏肓</td>
+                        <td class="name">恋に至る病</td>
+                        <td></td>
+                        <td></td>
+</tr>
+<tr>
+                        <td><div class="summary">制片人: 映画「盤上の向日葵」製作委員会 → 高橋敏弘、門屋大輔、野村英章、; 动画制作: [新增] 松竹映像センター; 执行制片人: [新增] 吉田繁暁; meta_tags: [&#39;剧情&#39;, &#39;小说改&#39;, &#39;悬疑&#39;, &#39;日本&#39;, &#39;电影&#39; → [&#39;悬疑&#39;, &#39;日本&#39;, &#39;小说改&#39;, &#39;电影&#39;, &#39;剧情&#39;</div></td>
+                        <td class="id-col"></td>
+                        <td class="name-cn">棋盘上的向日葵</td>
+                        <td class="name">盤上の向日葵</td>
+                        <td></td>
+                        <td></td>
+</tr>
+                </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showSection(name) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.getElementById(name).classList.add('active');
+            event.target.classList.add('active');
+        }
+        
+        function filterTable(type, keyword) {
+            const table = document.getElementById('table' + type.charAt(0).toUpperCase() + type.slice(1));
+            if (!table) return;
+            const rows = table.getElementsByTagName('tbody')[0].getElementsByTagName('tr');
+            const kw = keyword.toLowerCase();
+            for (let row of rows) {
+                let text = '';
+                for (let cell of row.cells) {
+                    text += cell.textContent.toLowerCase() + ' ';
+                }
+                row.style.display = text.includes(kw) ? '' : 'none';
+            }
+        }
+    </script>
+</body>
+</html>
